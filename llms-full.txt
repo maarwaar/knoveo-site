@@ -468,3 +468,159 @@ The book fair looks like a school event. It is really a store. With free rent, f
 38. Scholastic Book Fairs, eWallet and Share the Fair pages
 39. NPR and Publishers Weekly (October 2023)
 40. NPR and Publishers Weekly (October 2023): apology dated October 24, 2023
+
+
+## Why Is Movie Theater Popcorn So Expensive?
+
+Film title: Why Is Movie Theater Popcorn So Expensive? It Pays for the Movie
+Page: https://knoveo.com/stories/popcorn-pays/
+
+### The short answer
+Because the ticket mostly pays for the movie, and the snacks pay for the cinema. At AMC, the world's biggest cinema chain, the average ticket in 2025 cost $12.09 and the average visitor spent another $7.62 on food and drink. By Knoveo's own arithmetic from AMC's figures, about 48 cents of each ticket dollar went to the film studios as rent for the film, while the food itself cost under 20 cents of each snack dollar. That leaves about $6.28 per visit from the ticket and about $6.13 from snacks, before rent and wages. Even so, AMC lost $17.4 million on its operations in 2025.
+
+### What we checked
+- In 2025 AMC took $2,652.8 million in admissions and $1,671.3 million from food and beverage; film rental costs were $1,275.2 million and food and beverage costs $327.0 million. (Source: AMC Entertainment, full-year 2025 results (SEC filing))
+- AMC's average ticket was $12.09 and food and beverage spend per visitor was $7.62 in 2025, from 219.4 million visits. (Source: AMC Entertainment, full-year 2025 results)
+- In 2019 AMC had 356.4 million visits, an average ticket of $9.26 and food and beverage spend of $4.82 per visitor. (Source: AMC Entertainment, full-year 2019 results (SEC filing))
+- AMC had an operating loss of $17.4 million in 2025 and a net loss of $632.4 million. (Source: AMC Entertainment, full-year 2025 results)
+- Early movie palaces kept popcorn out; it came in during the Great Depression, when a bag cost 5 to 10 cents. (Source: Smithsonian magazine)
+- An economist estimated in 2008 that an $8 bucket held about 90 cents of ingredients. (Source: Richard McKenzie (2008), as reported by The Hustle)
+
+### Questions
+**Why is movie theater popcorn so expensive?**
+Because the cinema keeps much more of a snack dollar than of a ticket dollar. At AMC in 2025, about 48 cents of each ticket dollar went to the studios, while the food cost under 20 cents of each snack dollar (Knoveo's arithmetic from AMC's figures, before rent and wages).
+
+**How do movie theaters make money?**
+From three pots: tickets, which they share with the film studios; food and drink, which they keep most of; and other income such as advertising. AMC took $2.65 billion from tickets, $1.67 billion from food and drink and about $525 million from everything else in 2025.
+
+**Does AMC make a profit?**
+Not in 2025. AMC had an operating loss of $17.4 million and a net loss of $632.4 million after interest and refinancing costs.
+
+### The whole story
+
+#### Cold open
+A movie ticket. And a tub of popcorn. At AMC, the world's biggest cinema chain, the average ticket in 2025 cost twelve dollars and nine cents. And the average visitor spent another seven sixty-two on food and drink. So which one pays for the cinema? Cut both dollars open. From a ticket dollar, about forty-eight cents goes straight to the film studio. From a snack dollar, about twenty cents pays for the food. The rest stays with the cinema. This is why movie popcorn costs so much. It is paying for the movie.
+
+#### The Split
+Start with the biggest chain of all. AMC runs eight hundred and fifty-five cinemas, with nine thousand six hundred and forty screens, in America and Europe. Its European arm includes Odeon in Britain and Ireland, and cinemas in eight other countries. In 2025, it sold two hundred and nineteen million visits. Those visits brought in two point six five billion dollars in tickets. And one point six seven billion in food and drink. Tickets look like the bigger business. But look at what each one costs. Of the ticket money, one point two eight billion went to the studios that made the films. The films are not bought. They are rented, and the fee is a share of each film's box office. A hit film earns more, and so does its studio. In some European countries, the cinema pays a flat amount per ticket instead. That is forty-eight cents of every ticket dollar. Of the snack money, the food itself cost three hundred and twenty-seven million. Under twenty cents of every snack dollar. There is a third, smaller pot: five hundred and twenty-five million from on-screen ads, loyalty fees and renting out the auditoriums. So per visit, the cinema keeps about six dollars twenty-eight from the ticket. And about six thirteen from the snacks. In America, the snack spend is higher still: eight fifty-seven a visitor. In Europe, five twenty-eight. Tickets cost more in America too: twelve seventy-eight, against ten thirty-nine in Europe. Almost the same. From a counter that sells corn, butter and sugar water. One building, two businesses. And the small one, behind the counter, is the one with room to breathe. These are our sums, before rent and wages. But the shape is clear.
+
+#### Banned
+So how did a snack end up paying for the cinema? At first, cinemas would not even let it in. Popcorn was already a street snack. The first steam-powered popcorn machine rolled out in eighteen eighty-five. Early movie palaces had beautiful carpets and rugs, and nobody wanted popcorn ground into them. So street sellers set up outside, and sold popcorn to people on their way in. Then, in 1927, films got sound, and a far bigger crowd came in. By 1930, ninety million tickets a week. Then came the Great Depression. A bag of popcorn cost five to ten cents. A treat almost anyone could afford. For the seller, a ten dollar sack of kernels could last for years. So cinemas stopped fighting it, and started selling it themselves. One Dallas chain put popcorn machines in eighty of its cinemas, but not in its five best ones. Within two years, the cinemas with popcorn saw profits soar. The five without went into the red. For many cinemas, selling snacks is what got them through the Depression. In the Second World War, sugar ran short, so candy and soda did too. By 1945, more than half of all the popcorn eaten in America was eaten at the movies. Cinemas had learned something. The film brought the crowd in. The counter paid the bills. In 1957, a forty-second cartoon told audiences: let's all go to the lobby. It worked so well that, in two thousand, the Library of Congress added it to the National Film Registry. Then television arrived, and fewer people went out to the movies. Popcorn sales fell with them, into the nineteen sixties. Cinemas with fewer customers leaned even harder on the counter. The snack that was kept outside had moved in. And it never left.
+
+#### The Markup
+But here is the part that stings. In two thousand eight, an economist, Richard McKenzie, put the ingredients in an eight dollar bucket at about ninety cents. That sounds like a rip-off. And for one bucket, maybe it is. In 2012, a moviegoer in Michigan even sued a cinema chain over its snack prices. The case was dismissed. One industry veteran put it bluntly. His friend's family had run cinemas since nineteen-oh-eight, and said: we left the movie business, and we're now in the popcorn business. But two other economists looked at five years of one cinema chain's sales, and found something else. The people who buy snacks are often the keenest fans, who come back again and again. Charging them more for popcorn lets the cinema keep the ticket price lower for everyone else. So the expensive tub may be the reason your ticket is not even more expensive. The popcorn money pays for what the ticket can't: the staff, the rent, the air conditioning, and the next big screen upgrade. And the studio's share is why the ticket alone cannot carry the building.
+
+#### The Catch
+Which brings us to the catch. Even with all that popcorn, the biggest chain is not getting rich. After the studios and the food, AMC still had to pay rent of eight hundred and eighty-seven million dollars. And one point seven nine billion more to run the cinemas, from staff to power to repairs. Add it all up, and in 2025 AMC lost seventeen million dollars on its operations. That was better than 2024, when the operating loss was seventy-nine million. But it was still a loss. After interest and refinancing costs, the full loss was six hundred and thirty-two million. Even the food got dearer. In 2019 it cost AMC sixteen cents of each snack dollar. In 2025, almost twenty. The studios, meanwhile, took a slightly smaller share: fifty-one cents of a ticket dollar in 2019, forty-eight in 2025. And with fewer cinemas, rent fell too. But not by enough to turn a profit. So the popcorn is not making a cinema chain rich. It is keeping the lights on. In that losing year, the snack counter still kept one point three four billion dollars after paying for the food.
+
+#### Emptier Seats
+And there is one more twist. The seats are emptier than they used to be. In 2019, AMC sold three hundred and fifty-six million visits. In 2025, two hundred and nineteen million. One hundred and thirty-seven million fewer. Even against 2024, visits fell by about five million. Yet snack spending per visitor still rose, from seven twenty-five to seven sixty-two. Ticket money fell, from three point three billion dollars to two point six five. But snack money barely moved: one point seven two billion then, one point six seven now. Fewer people came. But each one spent far more at the counter. Food and drink per visitor rose from four dollars eighty-two to seven sixty-two. And the counter keeps growing. AMC sells collectible popcorn buckets, tied to the big films. It serves alcohol in three hundred and eighty-six of its American cinemas. It even sells its own popcorn in shops, ready to eat or for the microwave. And about thirty-nine million households are signed up to its loyalty program. Since 2019, snack spending per visitor is up fifty-eight percent. The average ticket rose thirty-one percent. The counter has quietly become the steadiest part of the business. One estimate cited by Smithsonian magazine puts concessions at nearly half of a cinema's profit.
+
+#### The Idea
+So what are you really paying for, at the movies? Not the corn. In that two thousand eight estimate, the ingredients came to under a dollar. About half of your ticket pays the studio that made the film. Most of your popcorn money pays for the building you watch it in. The seat, the screen, the staff, and the lights that go down when the film begins. The movie is what brings you in. The popcorn is what pays the rent. If you enjoyed this, subscribe. Next: the gift card rack, and the three companies it pays.
+
+### Sources
+1. AMC Entertainment, full-year 2025 results (SEC filing, February 2026)
+2. AMC Entertainment, full-year 2025 results; studios' share and food cost worked out by Knoveo
+3. AMC Entertainment, 2025 annual report (Form 10-K)
+4. AMC Entertainment, 2025 annual report (Form 10-K); full-year 2025 results
+5. AMC Entertainment, full-year 2025 results; studios' share and food cost worked out by Knoveo ($12.09 x 51.9%)
+6. AMC Entertainment, full-year 2025 results; studios' share and food cost worked out by Knoveo ($7.62 x 80.4%)
+7. Smithsonian magazine, "Why do we eat popcorn at the movies?"
+8. Richard McKenzie, "Why Popcorn Costs So Much at the Movies" (2008), as reported by The Hustle
+9. The Hustle, "Why is movie theater popcorn so outrageously expensive?"
+10. Marketplace (August 2014)
+11. Ricard Gil and Wesley Hartmann, study of one cinema chain's data, as reported by The Hustle
+12. AMC Entertainment, full-year 2025 results (SEC filing, February 2026): operating loss $17.4M
+13. Knoveo's arithmetic from AMC's 2019 and 2025 results ($278.7M of $1,719.6M; $327.0M of $1,671.3M)
+14. Knoveo's arithmetic from AMC's 2019 and 2025 results ($1,699.1M of $3,301.3M; $1,275.2M of $2,652.8M)
+15. AMC Entertainment, full-year 2019 results (SEC filing, February 2020); full-year 2025 results
+16. AMC Entertainment, full-year 2025 results; studios' share and food cost worked out by Knoveo ($1,671.3M - $327.0M)
+17. AMC Entertainment, full-year 2019 results (SEC filing, February 2020)
+18. AMC Entertainment, full-year 2019 results (SEC filing, February 2020); full-year 2025 results (food and beverage revenue per patron)
+19. Knoveo's arithmetic from AMC's 2019 and 2025 results ($4.82 to $7.62; $9.26 to $12.09)
+
+
+## Who Really Makes Store Brands?
+
+Film title: Who Really Makes Store Brands? The Company With No Name
+Page: https://knoveo.com/stories/store-brands/
+
+### The short answer
+Often, a company whose name is not on the box. In October 2024, frozen waffles sold under more than 40 brands, including Walmart's Great Value and Target's Good & Gather, were recalled for possible listeria at one plant in Ontario, Canada; no confirmed illnesses were reported. The maker was TreeHouse Foods, which calls itself a leading private brands manufacturer in North America. Store brands sold a record $282.8 billion in the US in 2025. US labelling rules say a food label must name its maker, packer or distributor, and say "Distributed by" or "Manufactured for" when that name did not make it. It does not have to say who did.
+
+### What we checked
+- US store-brand sales reached a record $282.8 billion in 2025, 21.3% of dollar sales. (Source: Private Label Manufacturers Association with Circana data (January 2026))
+- The October 2024 waffle recall covered more than 40 brands, including Great Value and Good & Gather; no confirmed illnesses were reported. (Source: TreeHouse Foods recall notice published by the FDA; Fox 5 New York)
+- TreeHouse had net sales of $3,354.0 million in 2024; Walmart was 23.9% of them and its ten largest customers 57.1%. (Source: TreeHouse Foods, 2024 annual report (Form 10-K))
+- TreeHouse bought most of ConAgra's store-brand business for $2.7 billion in 2016. (Source: TreeHouse Foods, completion announcement (February 2016))
+- Investindustrial bought TreeHouse in February 2026 for $22.50 a share plus a contingent value right, an enterprise value of about $2.9 billion. It had bought TreeHouse's meals business in 2022 for $950 million. (Source: TreeHouse Foods and Investindustrial filings)
+- In 2007 one plant in Georgia made both Peter Pan and Great Value peanut butter; the outbreak sickened 628 people in 47 states. (Source: CDC, Morbidity and Mortality Weekly Report (2007))
+
+### Questions
+**Who makes store brands?**
+Many are made by specialist manufacturers whose names are not on the box, and some by companies that also make name brands. TreeHouse Foods, for example, makes store-brand crackers, cookies, coffee, creamer and more for retailers including Walmart.
+
+**Are store brands made in the same factories as name brands?**
+Sometimes. In 2007 one plant made both Peter Pan and Great Value peanut butter, and in 2024 one plant's waffles were sold under more than 40 brands.
+
+**How can I tell who made my store brand?**
+Look for "Distributed by" or "Manufactured for" on the label. Under US rules (21 CFR 101.5) those words mean the company named did not make it. The label does not have to name the real maker.
+
+### The whole story
+
+#### Cold open
+Two boxes of frozen waffles, from two rival stores. One says Great Value, from Walmart. One says Good and Gather, from Target. In October 2024, both were recalled. By the same company. The reason was possible listeria, at one plant in Ontario, Canada. Because both came out of the same plant, run by the same company. By the time the recall was finished, it covered more than forty brands. They were sold at Walmart, Target, Kroger, Whole Foods, Trader Joe's and more. No confirmed illnesses were reported. Walmart's. Target's. Kroger's. Whole Foods'. Even a well-known national brand, Kodiak. The company behind all of them has a name almost nobody knows. This is who makes the store brand. The company with no name.
+
+#### The Boom
+Start with how big store brands have become. In 2025, Americans spent a record two hundred and eighty-three billion dollars on store brands. That is more than one dollar in every five spent on everyday goods. And almost one item in every four. Store-brand sales grew three point three percent. The big national brands grew one point two. Store brands also sold a record sixty-nine billion items, while the national brands sold fewer than the year before. The fastest growth was in the fridge, in drinks and in pet food. Over five years, their share of spending rose from nineteen percent to twenty-one. In those five years, store-brand sales grew by sixty-five billion dollars, about thirty percent. The industry's own trade group says store brands now win on quality, health and more, not just on price. A store brand is owned by the store. The name, the box, the price, are the store's. But stores are not factories. Someone else makes what goes inside. One plant can fill boxes for dozens of stores. Only the box changes. For many store-brand crackers, cookies, creamers and pickles, one of those makers is TreeHouse Foods.
+
+#### The Maker
+TreeHouse calls itself a leading private brands snacking and beverage manufacturer in North America. It is based in Oak Brook, Illinois, near Chicago. In 2024, it sold three point three five billion dollars of food and drink. It ran twenty-five factories: twenty in the United States, and five in Canada. About seven thousand four hundred people work for it. Crackers and pretzels. Cookies and candy. Coffee, tea and creamer. Pickles, cookie dough and hot cereal. Almost none of it carries the TreeHouse name. Most of its sales, two point six eight billion dollars, went to grocery stores, for their own brands. Another three hundred and eighty-nine million came from making products for other companies to sell under their names. And the rest went to restaurants, cafeterias and other food businesses. In its own words: we serve as the supply chain for our customers' brands. And one customer matters more than any other. Walmart bought twenty-four percent of everything it sold. Its ten largest customers together bought fifty-seven percent. So a company most shoppers have never heard of depends on a handful of the biggest stores in America.
+
+#### Built By Buying
+So how does a company with no brand get this big? By buying other people's factories. TreeHouse began in twenty oh five, when the dairy company Dean Foods spun off some of its specialty food businesses. Its own annual report says what came next: it operated largely as a private brands aggregator. In plain words: it bought one store-brand maker after another. The biggest deal came in 2016. TreeHouse bought most of ConAgra's store-brand business, for two point seven billion dollars. The company says that one deal nearly doubled its size. Then it went the other way. In 2022, it sold a large part of its meals business: pasta, dressings, jams, sauces, syrup and pie filling. That piece ran fourteen factories, in the United States, Canada and Italy, and was expected to bring in about one point six billion dollars a year. It went for nine hundred and fifty million dollars, and five hundred million of that paid down debt. The buyer renamed it Winland Foods. Remember that buyer. It comes back. And in January 2025, it bought a company that makes store-brand tea. That deal, Harris Tea, came with two more factories, in New Jersey and Georgia, and about three hundred workers. The price: about two hundred and five million dollars. Harris called itself the largest store-brand tea packer in America. It also packed tea for a name brand, Red Rose. Every deal followed one idea: make the products, and let the store own the name.
+
+#### The Hard Part
+But having no brand of your own has a cost. TreeHouse's own report admits that national brands have an advantage: people know their names. Its customers are few, and they are huge. They set the terms. In 2024, sales fell, from three point four three billion dollars to three point three five. It also decided to walk away from a whole line of ready-to-drink beverages. Lower prices took some of it. Fixing factories took some. The waffle recall took some too. And from three point three five billion dollars of sales, it kept a profit of twenty-seven million, from its continuing businesses. That is less than one cent on every dollar. Store brands tend to win shoppers when money is tight. TreeHouse notes their gains have been bigger in recessions. But the bigger the store brand gets, the stronger the store's hand. And the store is the customer.
+
+#### Sold
+Then, in 2025, the company itself went up for sale. In November, a European investment group agreed to buy it: Investindustrial. The same group that had bought TreeHouse's meals business three years earlier. The deal closed in February 2026. Shareholders got twenty-two dollars fifty a share in cash. Counting its debts, the whole company was valued at two point nine billion dollars. Shareholders also got a ticket to a possible bonus: a share of any money won in a lawsuit over TreeHouse's old coffee business. The same group already owned a European maker of store-brand tomatoes, juices and sauces, called La Doria. Piece by piece, one investor was gathering store-brand factories on both sides of the Atlantic. Its shares left the New York Stock Exchange. TreeHouse is now a private company. So the company behind the store brands is now even harder to see.
+
+#### The Idea
+So how would you ever know who made your store brand? Usually, you would not. Recalls are one of the few times it shows. In twenty oh seven, health officials traced an outbreak to peanut butter from one plant in Georgia. That one plant made Peter Pan, a national brand, and Great Value, Walmart's store brand. It made six hundred and twenty-eight people sick, in forty-seven states. The company that ran that plant was ConAgra. Nine years later, ConAgra sold its whole store-brand business. The buyer was TreeHouse. Different names. Different prices. Sometimes, the same factory. There is one clue, and it is on almost every box. American law says a food label must name who made it, packed it, or distributed it. And if that name did not make it, the label has to say so: Distributed by. Or Manufactured for. So when a box says distributed by your store, the store is quietly telling you that someone else made it. It just does not have to say who. The store owns the brand. A company you have never heard of makes what is inside. If you enjoyed this, subscribe. Next: the gift card rack, and the three companies it pays.
+
+### Sources
+1. Consumer Reports (October 2024)
+2. TreeHouse Foods recall, as reported by Just Drinks and Food Dive
+3. Fox 5 New York (25 October 2024)
+4. Consumer Reports (October 2024); Fox 5 New York (25 October 2024)
+5. TreeHouse Foods, recall announcement published by the FDA (22 October 2024)
+6. Private Label Manufacturers Association, with Circana data (January 2026)
+7. Private Label Manufacturers Association, with Circana data (January 2026): 21.3% dollar share
+8. Private Label Manufacturers Association, with Circana data (January 2026): 23.5% unit share
+9. Private Label Manufacturers Association, with Circana data (January 2026): 68.7 billion units, +0.6%; national brands -0.6%
+10. Private Label Manufacturers Association, with Circana data (January 2026), as reported by Grocery Dive and Retail Dive (dollar growth: refrigerated over 6%, beverages nearly 5%, pet care 3.7%)
+11. Private Label Manufacturers Association, with Circana data (January 2026), quoting its president
+12. TreeHouse Foods, 2024 annual report (Form 10-K)
+13. TreeHouse Foods, full-year 2024 results (February 2025)
+14. TreeHouse Foods, 2024 annual report (Form 10-K) (factory list counted by Knoveo)
+15. TreeHouse Foods, 2024 annual report (Form 10-K) (retail grocery, co-manufacturing, food-away-from-home and other)
+16. TreeHouse Foods, 2024 annual report (Form 10-K) (co-manufacturing)
+17. TreeHouse Foods, 2024 annual report (Form 10-K) (food-away-from-home and other: $288.2M)
+18. TreeHouse Foods, 2022 and 2023 annual reports (Form 10-K)
+19. TreeHouse Foods, completion announcement (February 2016)
+20. TreeHouse Foods, 2024 annual report (Form 10-K); Just-Food (August 2022)
+21. TreeHouse Foods, sale completion filing and announcement (October 2022); third-quarter 2022 report
+22. TreeHouse Foods, sale completion filing and announcement (October 2022)
+23. TreeHouse Foods announcement (December 2024), as reported by Food Dive
+24. TreeHouse Foods, as reported by Just Drinks (December 2024)
+25. TreeHouse Foods, full-year 2024 results (February 2025) (percentage points of the change in sales)
+26. Knoveo's arithmetic from TreeHouse's 2024 results ($26.9M of $3,354.0M)
+27. TreeHouse Foods and Investindustrial, completion announcement (SEC filing, 11 February 2026)
+28. TreeHouse Foods and Investindustrial, completion announcement (SEC filing, 11 February 2026) (enterprise value)
+29. TreeHouse Foods and Investindustrial (contingent value right), as reported by MarketScreener
+30. Just-Food (August 2022)
+31. CDC, Morbidity and Mortality Weekly Report (June 2007)
+32. CDC, Morbidity and Mortality Weekly Report (June 2007); TreeHouse Foods, 2023 annual report
+33. 21 CFR 101.5 (US food labelling rule)
