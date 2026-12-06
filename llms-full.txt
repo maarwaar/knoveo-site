@@ -647,3 +647,773 @@ So how would you ever know who made your store brand? Usually, you would not. Re
 31. CDC, Morbidity and Mortality Weekly Report (June 2007)
 32. CDC, Morbidity and Mortality Weekly Report (June 2007); TreeHouse Foods, 2023 annual report
 33. 21 CFR 101.5 (US food labelling rule)
+
+
+## Why Do We Put Salt on Icy Roads? Where Road Salt Comes From
+
+Film title: Why Do We Put Salt on Icy Roads? The Bet Behind Every Snowfall
+Page: https://knoveo.com/stories/road-salt/
+
+### The short answer
+Because salty water freezes at a lower temperature than pure water, so ice melts from underneath and lets go of the road. Rock salt works best above about 15°F, and the saltiest brine stops working at about -6°F (Maine DOT). Much of it comes from deep mines such as Goderich, Ontario, about 1,750 feet down, which Compass Minerals calls the largest underground rock salt mine in the world. Towns buy it in summer, before anyone knows if it will snow: in Maine's contract, towns commit to buy at least 75% of what they asked for, with the price held up to 125%.
+
+### What we checked
+- Rock salt works best above about 15°F, and the saltiest brine stops working at about -6°F. (Source: Maine Department of Transportation, "Understanding Salt" (2023))
+- In the year to September 2026, Compass Minerals' salt business brought in $1.09 billion. Road salt was 82% of the tons but 63% of the money. (Source: Compass Minerals fiscal 2026 results; Knoveo's arithmetic from its figures)
+- In Maine's road salt contract, towns commit to buy at least 75% of what they asked for, with the price held for up to 125%. (Source: Maine DOT road salt contract with Morton Salt, 2025-26)
+- After a hard winter, Compass planned about 12% higher road salt prices and about 13% fewer tons for this winter. (Source: Compass Minerals, fiscal 2026 results (November 2026))
+- In one Illinois township's bid in July 2026, two of the biggest salt companies sent back "no bid"; two other firms did bid. (Source: North London Township, Illinois, road salt bid results (July 2026))
+- Chloride levels have been rising in many US city streams. (Source: US Geological Survey (December 2014))
+
+### Questions
+**Why do we put salt on icy roads?**
+Salty water freezes at a lower temperature than pure water. Salt on the road makes brine, which melts the ice from underneath so it lets go of the road and can be ploughed off.
+
+**Below what temperature does road salt stop working?**
+Rock salt works best above about 15°F. The saltiest brine stops working at about -6°F, according to the Maine Department of Transportation.
+
+**Where does road salt come from?**
+Much of it is mined deep underground. Compass Minerals says its Goderich mine in Ontario, about 1,750 feet down, is the largest underground rock salt mine in the world.
+
+**How do towns buy road salt?**
+In advance, usually in summer, through contracts. In Maine's contract, towns commit to buy at least 75% of what they asked for, and the price holds for up to 125%.
+
+**Why did some towns run short?**
+After a hard winter, Compass said inventory availability constrained its sales, and planned higher prices and fewer tons. In one Illinois township's bid in July 2026, two of the biggest suppliers sent back "no bid".
+
+### The whole story
+
+#### Cold open
+Three in the morning. Snow on the road, and one truck, throwing salt. That salt was dug out of the ground, about seventeen hundred and fifty feet down, in a small town in Canada. And the town that's being salted tonight agreed to buy it last summer. Before anyone knew if it would snow. Every winter, America and Britain put millions of tons of salt on their roads. This is why we put salt on icy roads. And the bet that sits behind every snowfall.
+
+#### Why Salt
+Start with the ice. Pure water freezes at thirty-two degrees Fahrenheit. Zero Celsius. Salt dissolves into the thin film of water on the ice, and salty water freezes at a lower temperature. So the ice melts from underneath, and stops gripping the road. But it has a limit. Road crews say rock salt works best above about fifteen degrees Fahrenheit. The saltiest possible brine stops working at minus six. So on the coldest nights, crews mix in other chemicals, or spray salty water before the storm even starts. Wetting the salt first helps it stick. One state says that can cut salt use by thirty percent. The idea is old. National Geographic says Detroit was the first city to salt its roads, in nineteen-forty. Other accounts point to New Hampshire, a few years earlier. Either way, it spread with paved roads and cars. Detroit had a head start. It was sitting on a salt mine.
+
+#### The Mine
+Therefore, follow the salt down. To Goderich, Ontario, on the shore of Lake Huron. In eighteen sixty-six, people here found salt in the ground. Today a company called Compass Minerals mines it, about seventeen hundred and fifty feet below the surface. Compass calls it the largest underground rock salt mine in the world. Down there, machines cut the salt out of the rock. Then it's carried up to the surface, crushed, and piled by the water. Compass says the mine can produce eight million tons of salt a year. It has its own deep-water port. Ships carry the salt across the Great Lakes. In 2011, a tornado tore through the site above ground. The company said there was no damage to the mine underneath. Compass runs two more rock salt mines. One in Louisiana, and one under Cheshire, in England. Compass calls Winsford the largest dedicated rock salt mine in the UK. But having salt is the easy part. Selling it means guessing the weather.
+
+#### The Promise
+Here's how a town buys it. In spring and summer, states and towns ask the salt companies for sealed bids. Maine's transport department bought its salt for last winter from a company called Morton Salt. Over a hundred thousand tons, split into four areas. Between seventy-three and eighty-five dollars a ton. And here's the catch. Towns that take that price promise to buy at least seventy-five percent of what they asked for. Even if it barely snows. And if it snows a lot, the price holds for up to a hundred and twenty-five percent. After that, they're on their own. A Chicago suburb, Downers Grove, has the same kind of deal. At least eighty percent. Up to a hundred and twenty. Across Pennsylvania last season, prices ran from about sixty dollars a ton to a hundred and eleven. So the town is betting on the winter. And so is the salt company. A mild winter leaves salt sitting in sheds. A hard one can empty them.
+
+#### The Money
+Therefore, look at what the miner earns. Compass is on the stock market, so it has to publish its numbers. In the year to September 2026, its salt business brought in one point one billion dollars. Most of the salt, by weight, went on roads. Eight point nine million tons. At about seventy-seven dollars a ton. But salt for kitchens, shops and factories sold for two hundred and seven dollars a ton. So roads were eighty-two percent of the tons, but only sixty-three percent of the money. After its operating costs, the salt business kept about fifteen cents of every dollar. And timing is everything. About two-thirds of its de-icing sales happen between November and March. One mild winter, and the trucks stay parked.
+
+#### Ran Out
+But last winter was not mild. In 2025, winter came hard in many places. Demand was strong, and towns burned through their salt. Compass sold one percent less road salt that year. Not because nobody wanted it. In its own words, inventory availability constrained sales. It didn't have enough to sell. Then came the next round of bids. For this winter, Compass planned to charge about twelve percent more, and sell about thirteen percent less. It calls this a deliberate focus on value over volume. In one Illinois township's bid this July, two of the biggest salt companies sent back two words. No bid. Others did bid. The lowest was ninety-two dollars a ton.
+
+#### The Bill
+And the bill doesn't end at the bid. When snow melts, the salt goes with it. Into drains, streams and lakes. In 2014, the US Geological Survey found chloride rising in eighty-four percent of the city streams it studied. At some sites, the level was above the federal limit for aquatic life for more than a hundred days a year. But salt also saves lives. One study found salting cut crashes by eighty-eight percent. So crews are trying to use less. Spray earlier, and wet the salt so more of it stays on the road.
+
+#### The Idea
+So, why do we put salt on roads? Because salty water freezes later. That part is chemistry. The rest is a bet. Towns promise to buy before the snow. Miners decide how much to dig. And when winter is hard, whoever has the salt sets the price. Next: how a fifteen-dollar gym makes money, when most of its members are somewhere else. Subscribe to Knoveo for the businesses hiding in plain sight.
+
+### Sources
+1. Compass Minerals, fiscal 2026 annual report (Form 10-K)
+2. Maine Department of Transportation, road salt contract with Morton Salt, 2025-26
+3. Maine DOT, 'Understanding Salt' (2023)
+4. Maryland State Highway Administration, salt reduction fact sheet
+5. National Geographic (2014); University of Minnesota LTAP
+6. Goderich Salt Mine historical marker; Compass Minerals
+7. Compass Minerals, fiscal 2026 annual report (Form 10-K) (Compass's own description)
+8. Compass Minerals, fiscal 2012 annual report (Form 10-K)
+9. Village of Downers Grove, Illinois, council item (October 2025)
+10. Pennsylvania COSTARS road salt contract, 2025-26 season
+11. Compass Minerals, fiscal 2026 fourth-quarter and full-year results (November 2026)
+12. Compass Minerals, fiscal 2026 fourth-quarter and full-year results (November 2026); figure worked out by Knoveo
+13. Compass Minerals, fiscal 2026 fourth-quarter and full-year results (November 2026); figure worked out by Knoveo ($162.9 million of $1,092.6 million)
+14. Compass Minerals, fiscal 2026 results ('favorable winter demand in key markets'); Associated Press (March 2026)
+15. Compass Minerals, fiscal 2026 fourth-quarter and full-year results (November 2026) (fiscal 2027 plan)
+16. North London Township, Illinois, road salt bid results (July 2026)
+17. US Geological Survey (December 2014) (30 sites on 19 streams)
+18. US Geological Survey (December 2014)
+19. Marquette University study, as reported by National Geographic (2014)
+
+
+## How Does Waste Management Make Money? It Owns the Landfill
+
+Film title: How Does Waste Management Make Money? It Owns the Hole
+Page: https://knoveo.com/stories/landfill/
+
+### The short answer
+WM (Waste Management) is the biggest owner of landfills in North America by its own count: it owns or operates 257 of them. Collecting trash brought in about $15.4 billion of its $25.2 billion of revenue in 2025, about 61 cents of every dollar by Knoveo's arithmetic. But every truck from every company has to empty somewhere. Rival haulers with no landfill of their own often drive to WM's and pay a charge at the gate, called a tipping fee, and WM's own trucks keep the money inside the company by using WM's own landfills.
+
+### What we checked
+- WM owns or operates 257 landfills, the most in North America by its own count. (Source: WM 2025 annual report (Form 10-K))
+- Collection brought in about $15.4 billion of WM's $25.2 billion of revenue in 2025. (Source: WM 2025 annual report; Knoveo's arithmetic)
+- WM's landfills have about 38 years of room left on average. (Source: WM 2025 annual report (Form 10-K))
+- WM's annual report says the cost of building a landfill is a barrier to owning one. (Source: WM 2025 annual report (Form 10-K))
+- In 1998 the company restated its earnings; the US Securities and Exchange Commission described the case in litigation releases. (Source: SEC litigation releases 17435 (2002) and 19351 (2005))
+- Landfills are a large source of methane emissions, some of which escapes even where gas is captured. (Source: Cusworth et al., Science (2024); EPA figure for 2021)
+
+### Questions
+**How does Waste Management make money?**
+From collecting trash and, above all, from owning where it goes. It owns or operates 257 landfills, so its own trucks pay its own landfills, and rival haulers without a landfill pay a gate charge called a tipping fee.
+
+**Where does trash go after it is picked up?**
+Usually from the truck to a transfer station, where it is loaded onto bigger trucks, and then to a landfill. The film follows one bag along that route.
+
+**What is a tipping fee?**
+The charge a landfill makes at the gate, usually by the ton, for every truck that empties there, including trucks from rival companies.
+
+**How do landfills work as a business?**
+The space is the product. It gets used up, it is hard and costly to get permission for new space, and a closed landfill still has to be looked after for years.
+
+### The whole story
+
+#### Cold open
+You tie the bag. You drag the bin to the curb. A truck takes it away. Most people think the truck is the business. It is not. Follow the truck, and it ends up here. At a gate. Behind the gate is a hole. And trucks from rival companies line up to pay to use it. The biggest owner of those holes in North America is a company called WM. Waste Management. It owns or operates two hundred and fifty-seven landfills. This is how Waste Management makes money. It owns the hole.
+
+#### The Truck
+Start with the part you can see. In 2025, WM took in twenty-five point two billion dollars. Most of it came from trucks. Picking up from offices, factories and homes brought in fifteen point four billion. That is about sixty cents of every dollar the company makes. Offices and shops paid the most, about five point six billion dollars. Homes paid three point five. And no single customer matters much. The biggest one is less than five percent of sales. And it keeps raising its prices. In 2025, the average price for pickup went up four point three percent. It takes a lot of people. About sixty thousand five hundred of them. And a lot of driving. So the full trucks often stop first at a transfer station. There, the trash is squeezed and loaded onto bigger trucks, trains or barges, for the long trip out of town. Collection is busy, it is visible, and lots of companies do it. But every truck, from every company, has the same problem. It has to empty somewhere.
+
+#### The Hole
+Therefore, the real prize is the hole. A modern landfill is not a dump. It is a lined, engineered pit, filled in layers called cells. In 2025, WM's landfills took in about a hundred and twenty-nine million tons. And they still have room for about five point one billion tons more. At today's pace, that is around thirty-eight years. Every ton that goes in uses up space. WM counts that cost too: about seven dollars a ton in 2025. And a full landfill is never finished. WM still looks after two hundred and forty-four closed or closing sites. Here is why that matters. You cannot just dig a new one. WM itself warns investors that permits can be hard to get, or to expand, because of land scarcity and public opposition. WM's own annual report says the huge cost of building and running a landfill is a barrier to owning one. So rival haulers, with no hole of their own, often drive to WM's. And they pay at the gate. That charge is called a tipping fee. In 2023, the average US landfill charged about fifty-seven dollars a ton. In the Northeast, about eighty-four. The price depends on the distance to the next landfill. The farther away the alternative, the more the gate can charge.
+
+#### Paying Itself
+But the cleverest part is what happens with WM's own trucks. When a WM truck tips at a WM landfill, the company is paying itself. In 2025, WM's landfills billed five point three five billion dollars. One point five seven billion of it came from WM's own trucks. Its transfer stations billed two point six three billion. One point one three billion of that came from its own trucks too. The company has a word for this. Internalization. It says using its own landfills usually brings higher margins and stronger cash flow, than paying someone else's gate. The landfills alone brought in three point seven eight billion dollars from outside customers. Just fifteen cents of every dollar WM makes, and the part that holds the rest together. Put the trucks and the holes together, and that business earned five point seven eight billion dollars of operating profit. About twenty-eight cents of every dollar, before head-office costs. And the prices keep rising. In 2025, average landfill prices rose two point six percent, and collection and disposal prices three point eight. For household trash at its landfills, the price rose six point five percent. A truck can be bought by anyone. A hole with thirty-eight years of room cannot.
+
+#### Built By Buying
+So how did one company end up with so many holes? It started in Chicago in 1968, when Dean Buntrock and Wayne Huizenga merged small garbage companies together. Its sales went from about five million dollars that year to seventeen million by 1971, when it sold shares to the public. Then it grew by buying local haulers, and their landfills. But in 1998, it all nearly came apart. The company restated years of results. Its profits had been overstated by about one point seven billion dollars. The regulator called it the largest restatement in corporate history, at that time. The regulator said one trick was simple: pretending the garbage trucks would last longer than they really did. Top executives later settled, without admitting or denying it, and paid about thirty-one million dollars. That same year, a rival called USA Waste merged with it, took the Waste Management name, and moved it to Houston. The buying never stopped. In 2020, it bought Advanced Disposal, for four point six billion dollars including debt. Before that deal closed, the Justice Department made WM sell some routes and landfills to a rival. In 2024, it bought Stericycle, a medical waste company, in a deal valued at about seven point two billion. Each deal brought more trucks, more routes, and more places to tip. Its nearest US rival, Republic Services, had sixteen point six billion dollars of revenue in 2025. WM had twenty-five point two.
+
+#### The Gas
+But a landfill has one more thing to sell. And it comes out of the trash itself. As food and paper rot underground, they give off gas. Mostly methane. WM drills wells into its landfills, pipes the gas out, and turns it into electricity, or into fuel. Some of that fuel goes back into WM's own natural gas trucks. In 2025, its renewable energy business made four hundred and seventy-eight million dollars of sales, and a hundred and thirty-five million of operating profit. It finished seven new gas-to-fuel plants in 2025, and those plants cut its tax bill by a hundred and eighty-four million dollars. There is a catch. The methane that escapes is a powerful greenhouse gas. In 2021, the EPA counted landfills as about fourteen percent of human-caused methane in the United States. And a study of more than two hundred landfills, flown over by aircraft, found plumes at about half of them. On average, the plumes it measured were one point four times bigger than the figures in the EPA's reporting program. And not everything pays. In 2025, WM's recycling business lost eighty million dollars as prices for materials fell. Its new medical waste business lost eighty-eight million too. Across the whole company, operating profit was four point three one billion dollars. Seventeen cents of every dollar.
+
+#### The Idea
+So, where does your trash go? Into a truck that almost anyone could own. And then into a hole that almost no one can. And in about thirty-eight years, when today's holes are full, WM will need new ones. Which is why it never stops buying. That is the business. Not picking it up, but owning the last place it can go. Next time a garbage truck passes, it is not the end of the story. It is the delivery. Next: who really makes your store brand. Subscribe to Knoveo for the businesses hiding in plain sight.
+
+### Sources
+1. WM, 2025 annual report (Form 10-K)
+2. WM, 2025 annual report (Form 10-K); share worked out by Knoveo
+3. WM, 2025 annual report (Form 10-K) (average yield)
+4. WM, 2025 annual report (Form 10-K) (excluding those acquired from Stericycle)
+5. WM, 2025 annual report (Form 10-K) (airspace depletion per ton)
+6. WM, 2025 annual report (Form 10-K) (risk factors)
+7. EREF, Analysis of MSW Landfill Tipping Fees (2023); national average $56.80, Southeast $43.18, Northeast $84.44
+8. WM, 2025 annual report (Form 10-K) (gross and intercompany landfill revenue)
+9. WM, 2025 annual report (Form 10-K) (gross and intercompany transfer revenue)
+10. WM, 2025 annual report (Form 10-K) (Collection and Disposal income from operations)
+11. WM, 2025 annual report (Form 10-K) (municipal solid waste yield)
+12. Encyclopedia of Chicago
+13. FundingUniverse, company history (as reported)
+14. US Securities and Exchange Commission, litigation releases 17435 (2002) and 19351 (2005)
+15. US Securities and Exchange Commission, litigation releases 17435 (2002) and 19351 (2005) (allegations)
+16. US Securities and Exchange Commission, complaint in litigation release 17435
+17. WM, completion announcement for Advanced Disposal (October 2020)
+18. WM, completion announcement for Stericycle (November 2024)
+19. Republic Services, full-year 2025 results; WM, 2025 annual report (Form 10-K)
+20. Cusworth et al., Science (2024), as reported by Phys.org; EPA figure for 2021
+
+
+## Who Makes McDonald's Fries? The Suppliers Behind Them
+
+Film title: Who Makes McDonald's Fries? Not McDonald's
+Page: https://knoveo.com/stories/fries/
+
+### The short answer
+Not McDonald's. The fries arrive at the restaurant already cut and frozen, made by suppliers that include Simplot, McCain and Lamb Weston. Lamb Weston is the one that shows its numbers, because it is on the stock market: about 15% of its fiscal 2026 sales came from McDonald's, close to $1 billion by Knoveo's arithmetic, and it kept about 4 cents of every dollar it sold. McDonald's names the potatoes it wants, including Russet Burbank and Shepody.
+
+### What we checked
+- About 15% of Lamb Weston's fiscal 2026 sales came from McDonald's. (Source: Lamb Weston fiscal 2026 annual report (Form 10-K))
+- McDonald's names the potato varieties it wants, including Russet Burbank and Shepody. (Source: McDonald's USA, product page and FAQ)
+- In America, McDonald's suppliers part-fry the fries in an oil blend with beef flavoring. (Source: McDonald's USA, Snacks & Sides FAQ)
+- The Lamb Water Gun Knife, invented in 1960, fires potatoes through a pipe into a grid of blades. (Source: Lamb Weston company history; McDonald's Corporation)
+- Lamb Weston gave customers a price cut and closed factories after a year with too many potatoes. (Source: Lamb Weston fiscal 2026 annual report (Form 10-K))
+
+### Questions
+**Who makes McDonald's fries?**
+Suppliers, not McDonald's. They include Simplot, McCain and Lamb Weston. The fries arrive at restaurants already cut and frozen. McDonald's has several suppliers, and no single one makes all of them.
+
+**How are McDonald's fries made?**
+Potatoes are washed, fired through a water knife into a grid of blades, blanched, part-fried, frozen and shipped. The restaurant finishes them in its fryer.
+
+**What is in McDonald's fries?**
+McDonald's says it uses varieties such as Russet Burbank and Shepody, and in America its suppliers part-fry them in an oil blend with beef flavoring. This is not a full ingredient list.
+
+**How much does Lamb Weston make from McDonald's?**
+About 15% of its fiscal 2026 sales came from McDonald's, close to $1 billion by Knoveo's arithmetic. Across the whole business it kept about 4 cents of every dollar.
+
+### The whole story
+
+#### Cold open
+A carton of fries. Hot, salty, and exactly the same as the last one you had. Here is the strange part. McDonald's didn't cut a single one of them. They arrive at the restaurant already cut, and frozen. The kitchen only finishes them in hot oil. The cutting happens hundreds of miles away, in a factory that fires potatoes through a pipe at seventy miles an hour. One of the companies that runs those factories is called Lamb Weston. And McDonald's is its biggest customer. About fifteen percent of everything it sells. This is who really makes McDonald's fries. And what it costs them to keep the job.
+
+#### The Handshake
+It didn't start this way. When McDonald's put fries on the menu in 1955, the crew cut potatoes by hand, in every restaurant. Then an Idaho potato man named J.R. Simplot bet on something new: french fries, frozen in a factory. His company says it made the first frozen fries that really worked, in the late nineteen-forties. In the late nineteen-sixties, he met Ray Kroc, the man building McDonald's into a chain. They agreed on a handshake. Simplot became the exclusive supplier of McDonald's fries. Frozen fries meant every restaurant got the same potato, cut the same way, all year round. By 1972, all of McDonald's fries were frozen. McDonald's even names the potatoes it wants. Russet Burbank, and Shepody. And in America, its suppliers part-fry them in an oil blend with beef flavoring. Some of the taste is added at the factory. But as the chain grew, one supplier was not enough. Today the big names behind McDonald's fries include Simplot, McCain, and Lamb Weston. In 2024, McDonald's named McCain its top supplier in the world. Simplot and McCain are private family companies. Their books are shut. But Lamb Weston is on the stock market. So it has to show its numbers.
+
+#### The Water Gun
+Therefore, start where it starts. In a pea factory. In nineteen-fifty, a man named Gib Lamb bought an old plant in Weston, Oregon, and froze peas. Ten years later, he invented the thing that made his name. The Lamb Water Gun Knife. Potatoes are pumped through a pipe of water, so fast that they hit a grid of blades, and come out as fries. No hands, no knives, and every fry the same width. It became the industry's standard way of cutting. Then the strips are blanched in hot water, to wash out natural sugars, so every fry browns to the same golden colour. McDonald's says Lamb Weston cuts its fries at seventy miles per hour. Then the fries are cooked briefly, frozen hard, and boxed. The potatoes come from farms like this one, in Washington State. McDonald's says the fields are circles so big, they can be seen from space. On a busy day, the farm can dig up to twenty-four hundred tons of potatoes. Most of them become McDonald's fries. Lamb Weston says most of its American potatoes grow in Washington, Idaho and Oregon, and are dug between July and October. So a year of fries comes out of the ground in about four months, and waits in storage. Lamb Weston now runs twenty-five factories, in eight countries, with about ten thousand people. It calls itself the number one supplier of frozen potato products in North America.
+
+#### The Customer
+But being number one does not make you the boss. In its last financial year, Lamb Weston sold six point six one billion dollars of potatoes. About sixty-five cents of every dollar came from the United States, even though it sells in more than a hundred countries. It has supermarket brands of its own, like Alexia and Grown in Idaho. But most of its fries go out under other people's names. About fifteen percent came from one customer. McDonald's. And that share has crept up. Fourteen percent in 2024, then fifteen, two years running. By our maths, that is close to a billion dollars a year, from one buyer. Its ten largest customers together bought about half of everything. When a few buyers take half your output, they set the terms. Here is what that looked like last year. Lamb Weston sold seven percent more fries. But the price it got fell six percent. The company calls this price and trade support for its customers. So it worked harder, and its gross profit still fell, to one point three six billion dollars. After everything, Lamb Weston kept two hundred and ninety million dollars of profit. That is about four cents on every dollar of fries it sold. Four cents. On a product that is famous all over the world. It also carries about three point nine billion dollars of debt. That is the trade. A huge, steady order. In return, a thin slice.
+
+#### Too Many Potatoes
+But the trouble last year did not come from McDonald's. It came from the ground. Lamb Weston's own report describes the squeeze. New factory capacity coming online, and fewer people visiting restaurants. And it says that in fiscal 2026, it had too many potatoes. It had to write off the extra. Potatoes it had paid to grow, and could not use. It closed a factory in Argentina. It shut down a production line in Australia. And in June 2026, it said it plans to close another, in the Netherlands. You can see the damage by region. North America sold four point four billion dollars, and earned one point one four billion before interest, tax and wear on its machines. That is about twenty-six cents on the dollar. The rest of the world sold two point two billion, but earned just a hundred and fifteen million. About five cents. A year earlier, that number had been more than twice as high. So the company is cutting. It says its savings plan passed a hundred million dollars in its first year. And it remembers a bad year before this one. In 2024, a new computer system briefly left it unsure what stock it held.
+
+#### Same Fry, Everywhere
+So why does a fry in Chicago taste like a fry in London? In Britain, McDonald's switched to only British potatoes in 2015. About two hundred British farms grow the potatoes for them. It said it would spend about seventy-nine million pounds a year on them. And it named the two companies that turn them into fries. McCain, and Lamb Weston Meijer, a European business that Lamb Weston now fully owns. McDonald's says McCain helps turn potatoes into fries served in more than a hundred countries. Different fields, different factories. The same varieties, the same cut, the same few companies. Lamb Weston's own list of rivals is short. McCain, Simplot, Cavendish Farms, Kraft Heinz, and two Dutch and Belgian makers. So a few big makers compete for the same few giant orders. And when they compete for the same orders, the price is what gives.
+
+#### The Idea
+So, who makes McDonald's fries? Not McDonald's. A small club of potato giants, with a water gun, and a field you can see from space. They control the potatoes, the factories, and the freezers. But the restaurant controls the order. And whoever controls the order, controls the price. Next time you eat one, remember: about four cents of that dollar went to the maker. Next: why college textbooks became codes you can't sell back. Subscribe to Knoveo for the businesses hiding in plain sight.
+
+### Sources
+1. McDonald's Corporation, '6 things you should know about McDonald's World Famous Fries'
+2. McDonald's USA, supplier story '100 Circle Farms'
+3. Lamb Weston, fiscal 2026 annual report (Form 10-K)
+4. J.R. Simplot Company, 'Our founder'
+5. J.R. Simplot Company, 'Our founder'; Associated Press obituary of J.R. Simplot (2008)
+6. Wikipedia, 'J. R. Simplot'
+7. McDonald's USA, product page for its fries
+8. McDonald's USA, Snacks & Sides FAQ
+9. McDonald's Corporation, 'National French Fry Day' story; McDonald's USA supplier pages
+10. McDonald's Corporation, 'National French Fry Day' story
+11. Nation's Restaurant News (2008); McCain Foods, company profile
+12. Lamb Weston, company history
+13. McCain production manager, McDonald's Canada video, as reported by ABC News (2014)
+14. Lamb Weston, fiscal 2026 annual report (Form 10-K); figure worked out by Knoveo
+15. Lamb Weston, fiscal 2026 annual report (Form 10-K) (price/mix)
+16. Lamb Weston, fiscal 2026 annual report (Form 10-K) (risk factors)
+17. Lamb Weston, fiscal 2026 annual report (Form 10-K) (net sales)
+18. Lamb Weston, fiscal 2026 annual report (Form 10-K) (segment adjusted EBITDA)
+19. Lamb Weston, fiscal 2026 annual report (Form 10-K) (segment adjusted EBITDA; 2025 figure worked out by Knoveo)
+20. McDonald's UK announcement (October 2015), as reported by Farming UK and Farmers Weekly
+21. PotatoPro, 'MacFry Academy' (NIAB and McDonald's UK and Ireland)
+22. McDonald's UK announcement (October 2015), as reported by Farming UK and Farmers Weekly; Source: Lamb Weston, fiscal 2026 annual report (Form 10-K) (former European joint venture)
+23. Lamb Weston, fiscal 2026 annual report (Form 10-K) (price and trade support to compete)
+24. Lamb Weston, fiscal 2026 annual report (Form 10-K); figure worked out by Knoveo (whole-company figure)
+
+
+## How Does Planet Fitness Make Money? Franchises, Not Gyms
+
+Film title: How Does Planet Fitness Make Money? Its Real Customer Isn't You
+Page: https://knoveo.com/stories/planet-fitness/
+
+### The short answer
+Not mainly from running gyms. In 2025 Planet Fitness took in about $1.3 billion, and its franchise business made $336.6 million of segment adjusted EBITDA, more than its own clubs ($206.3 million) or its equipment sales ($94.5 million). Of its 2,896 clubs at the end of 2025, franchisees owned 2,604. They pay a royalty, on average 6.7% of membership dues and annual fees, and the annual report says franchisees must purchase equipment from the company, replacing it every five to nine years.
+
+### What we checked
+- In 2025 the franchise segment made $336.6 million of adjusted EBITDA, against $206.3 million for company clubs and $94.5 million for equipment. (Source: Planet Fitness fiscal 2025 annual report (Form 10-K))
+- Franchisees owned 2,604 of 2,896 clubs at the end of 2025. (Source: Planet Fitness fiscal 2025 annual report)
+- Franchisees pay an average royalty of 6.7% of dues and annual fees, and must buy equipment from the company, replacing it every five to nine years. (Source: Planet Fitness fiscal 2025 annual report)
+- One club NPR visited in 2014 had room for about 300 people and about 6,000 members. (Source: NPR Planet Money (2014))
+- About 3.7 million teens signed up for the free High School Summer Pass in 2026. (Source: Planet Fitness press release (September 2026))
+- The Black Card was $24.99, held by 66.5% of members at the end of 2025. (Source: Planet Fitness fourth-quarter 2025 results)
+
+### Questions
+**How does Planet Fitness make money?**
+Mostly from its franchise owners. In 2025 the franchise business made $336.6 million of segment adjusted EBITDA, more than the company's own clubs or its equipment sales.
+
+**What is the Planet Fitness royalty?**
+Franchisees pay the company a royalty that averaged 6.7% of membership dues and annual fees, according to its 2025 annual report.
+
+**Do Planet Fitness franchisees have to buy equipment from the company?**
+Yes. The annual report says franchisees must purchase equipment from the company and replace it every five to nine years.
+
+**How many Planet Fitness clubs are franchised?**
+2,604 of 2,896 at the end of 2025.
+
+**Why does Planet Fitness offer a free summer pass to teens?**
+To bring in future members. About 3.7 million teens signed up in 2026, and 8.3% of 2025's teens became paying members, the company says.
+
+### The whole story
+
+#### Cold open
+This gym has room for about three hundred people at once. A reporter asked how many members it had. The answer: about six thousand. That sounds like the whole trick. Sell memberships, and hope people stay home. But Planet Fitness's biggest profit doesn't come from running gyms. It comes from the people who own the gyms. A cut of their fees, and the machines they have to buy. This is how Planet Fitness makes money. And who its real customer is.
+
+#### Ten Dollars
+Start with the price. Planet Fitness was founded in 1992, in Dover, New Hampshire, by two brothers, Michael and Marc Grondahl. The first club had classes, heavy free weights, a juice bar and daycare. About thirty dollars a month. And by their own account, it wasn't making any money. So, through the nineties, they cut the price. One account says it hit ten dollars a month in 1996. And ten dollars stayed the headline price for more than twenty years. The price was the message. This was a gym for people who don't like gyms. They called it the Judgement Free Zone. With an E in judgement, the way they spell it. Some clubs even had a lunk alarm, a siren for anyone grunting or slamming weights. And then there's the pizza. The company says it began in 1999, when a club in Concord lost hot water for days. Members kept coming anyway, so the founders bought everyone a slice. Pizza at a gym sounds like a joke. But it tells you who they wanted: beginners, not bodybuilders. But ten dollars couldn't last. In 2024, the basic Classic membership went to fifteen. There's also a premium tier, the Black Card, at twenty-four ninety-nine. By the end of 2025, sixty-six and a half percent of members were on it. And on top of the monthly fee, most members pay a yearly fee, currently forty-nine dollars.
+
+#### The Crowd
+Therefore, a cheap gym needs a lot of members per club. Back to that club. Room for three hundred. Six thousand members. It only works because they never all turn up at once. Some come at six in the morning. Some at night. Some twice a week. In 2013, Fortune reported more than six thousand members per club, on average. And some barely come at all. In 2014, NPR heard staff at that one club say about half the members never came in. That's one club, one claim, years ago. Planet Fitness publishes no figure for how many members stay away. What it does say is quieter. Its annual report says it has never needed time limits on its cardio machines. Busy enough to pay the rent. Never so busy that you queue. But members also leave. In the third quarter of 2026, about three point six percent left each month. So every club has to keep signing people up, just to stand still. And it does. Planet Fitness ended 2025 with about twenty point eight million members. In two thousand, eight hundred and ninety-six clubs.
+
+#### The Owners
+Now, here's the part most people miss. Of those clubs, Planet Fitness itself owned just two hundred and ninety-two. The other two thousand, six hundred and four belong to franchisees. Local owners who pay to use the name. And every month, they pay Planet Fitness a cut of what you pay them. It's a royalty. On average, six point seven percent of membership dues and annual fees. About sixty-three percent of clubs pay the full rate, seven percent. They also pay into national advertising funds. For 2026, that went from two percent to three. So the ads you see on TV are funded largely by the clubs' owners. Now the totals. In 2025, Planet Fitness took in one point three billion dollars. Its own clubs brought in five hundred and forty-six million. Franchising, four hundred and sixty-eight million. Equipment, three hundred and ten. But revenue isn't profit. Look at what each part earned. Franchising made three hundred and thirty-six million dollars of adjusted profit, before interest, tax and depreciation. That's about seventy-two cents of every franchise dollar. Franchising is about a third of the revenue, but more than half of the profit from its three businesses. Running gyms is hard work. Renting out the name is easier.
+
+#### The Machines
+And then there are the machines. Its annual report is blunt about it: franchisees must purchase equipment from us. So every new club is a new order. In 2025, Planet Fitness kitted out a hundred and fifty-two new franchise clubs. But the machines don't last forever. Franchisees generally replace them every five to nine years, depending on how busy the club is. Therefore, the busier the club, the sooner it buys new treadmills. From headquarters. Equipment sales grew twenty-one percent in 2025, to three hundred and ten million dollars. The company calls replacing machines a predictable and growing revenue stream. You pay fifteen dollars. The owner pays for the treadmill.
+
+#### Free For Teens
+But how do you keep finding thousands of new members, every year, for every club? One answer: give it away. Every summer, high-school students can work out free. In 2026, about three point seven million teens took part, and logged nineteen point four million workouts. The company says it has waived more than four hundred and sixty million dollars in dues since 2019. That isn't charity. In 2025, it turned eight point three percent of its summer teens into paying members. A free summer is a cheap way to meet next year's members.
+
+#### The Limit
+But the price is now the hard part. The plan was to raise the Black Card from twenty-four ninety-nine to twenty-nine ninety-nine. In May 2026, the company paused that national rise, pending a broader pricing review. It tested a ten-dollar deal again too. Its CEO said that didn't pay off across the system. Now it plans smaller, regional Black Card increases in 2027. And in November 2026, it announced a strategic review of the US clubs it runs itself. A review can end with a sale. Then Planet Fitness would lean even harder on the owners.
+
+#### The Idea
+So, how does Planet Fitness make money? You pay for a cheap membership. Most likely, at a club someone else owns. That owner pays a cut of every fee, and buys the machines, again and again. Planet Fitness sells you a gym. It sells them the business of running one. Next: the propane tank you swap at the gas station, and how much gas is really in it. Subscribe to Knoveo for the businesses hiding in plain sight.
+
+### Sources
+1. NPR Planet Money (2014); one club
+2. Planet Fitness, fiscal 2025 results (February 2026)
+3. Planet Fitness, fiscal 2025 annual report (Form 10-K)
+4. Club Solutions Magazine (2016)
+5. Entrepreneur (2014)
+6. Business Insider (2015)
+7. Planet Fitness, 'The real story behind Pizza Monday'
+8. Planet Fitness, fourth-quarter 2025 earnings call (February 2026)
+9. Fortune (2013)
+10. Planet Fitness, third-quarter 2026 results and earnings call (November 2026)
+11. Planet Fitness, fiscal 2025 results (February 2026); figure worked out by Knoveo
+12. Planet Fitness, High School Summer Pass press releases (May and September 2026)
+13. Planet Fitness, first-quarter 2026 results (May 2026)
+
+
+## Why Are College Textbooks So Expensive? The Access Code
+
+Film title: Why Are Textbooks So Expensive? The Book You Can't Sell Back
+Page: https://knoveo.com/stories/textbooks/
+
+### The short answer
+On average, for students today, they are not: students spent about $338 a year on course materials in 2025-26, about half of the $701 in 2007-08 (NACS survey). What changed is that the book became a code. McGraw Hill says most of its Connect codes give 180 days of access, and a used book most likely won't come with a working code, so there is nothing to sell back. Since 2016 a federal rule has let colleges put the cost of books on the tuition bill, with conditions; the publishers call it Inclusive Access.
+
+### What we checked
+- Students spent about $338 a year on course materials in 2025-26, against $701 in 2007-08. (Source: National Association of College Stores, Student Watch (July 2026))
+- McGraw Hill says most of its Connect codes give 180 days of access, and a used book most likely won't come with a working code. (Source: McGraw Hill, Connect access code FAQ)
+- Since July 2016, a federal rule has let colleges put book costs on the tuition bill, with conditions. (Source: US Department of Education cash management rule, as described by NASFAA and SPARC)
+- McGraw Hill's college business earned about 44 cents on every dollar of revenue, but the whole company kept $35.3 million of net income and carries about $2.6 billion of debt. (Source: McGraw Hill fiscal 2026 annual report (Form 10-K); Knoveo's arithmetic)
+
+### Questions
+**Why are college textbooks so expensive?**
+For many students the problem is not the sticker price but that the book is now an access code. Codes switch off, usually after about 180 days at McGraw Hill, and cannot be sold back, so the old used-book market no longer helps.
+
+**What is Inclusive Access?**
+A way for colleges to put the cost of course materials on the tuition bill, allowed by a federal rule since 2016 with conditions. Supporters say students get day-one access at a lower price; critics say the opt-out is easy to miss and shuts out cheaper used copies.
+
+**Can I sell back a textbook with an access code?**
+The book perhaps, but a used book most likely won't come with a working code, McGraw Hill says, so it is worth less.
+
+**Are students paying more for textbooks than before?**
+On average, less: about $338 a year in 2025-26, against $701 in 2007-08, according to the National Association of College Stores.
+
+### The whole story
+
+#### Cold open
+For years, the end of a college term had a ritual. You carried your textbook back to the store, and they paid you for it. Today, for millions of students, there is nothing to carry back. The book is a code. It switches off after about six months. And it can't be resold. And here is the twist. Students now spend about half what they did on course materials back in two thousand seven. Yet one of the biggest publishers, McGraw Hill, earns about forty-four cents on every dollar from its college business, before interest, tax, and wear on its assets. How do both of those things happen at once? Why are college textbooks so expensive? They are not, any more. They became something else.
+
+#### The Old Book
+Start with the old book. In two thousand seven, students told surveyors they spent about seven hundred dollars a year on course materials. Between 2011 and 2018, the price of college textbooks in America rose about forty percent. But there was a release valve. Used books. A student bought a new copy, sold it back at the end of term, and the next student bought it used, for less. Students learned the routine. Buy early, sell back fast, before the price dropped. One book could pass through several students. But the publisher was paid only once, for the first sale. Critics long accused publishers of answering with frequent new editions, so last year's copy fell out of date. And then, they found a better answer. Move the homework.
+
+#### The Code
+Therefore, the book became a website. McGraw Hill's version is called Connect. The reading, the quizzes, and the graded homework, all behind a login. The platform marks the work too. Quizzes and homework are graded automatically, so the professor saves hours. If the professor sets the homework there, you need the code to hand it in. There is even a free two-week trial, so you can start the homework before you pay. McGraw Hill says most Connect codes give a hundred and eighty days of access. And a used book? McGraw Hill says it most likely won't come with a working code. So the used copy loses its point. The code is the thing you are really buying. It also fixes the edition problem. McGraw Hill now updates many books continuously, and calls it Evergreen. About sixty-eight percent of its college revenue now comes through that model. And here is the part that surprises people. The Labor Department found textbook prices steadily dropping, from 2018 to 2020. And student surveys show spending on course materials fell to about three hundred and thirty-eight dollars a year. So the book got cheaper. But it stopped being yours.
+
+#### The Bill
+But the biggest change was not the code. It was how you pay for it. In 2016, a federal rule changed. Colleges could put the cost of books straight onto the tuition bill. There were conditions. The price had to be below the market rate, and students had to be able to opt out. Publishers call this Inclusive Access. You are in by default, unless you say no. McGraw Hill's own description: unless students opt out, they receive all the required materials. By 2024, college negotiators told the government that more than fifteen hundred institutions offered programs like this. And opting out is rare. One community college leader wrote that their opt-out rate was only two percent. The charge shows up on the student account, next to tuition and fees. For a publisher, that changes everything. Instead of hoping each student buys, the whole class buys at once. McGraw Hill said its Inclusive Access sales grew twenty-three percent in one year. Supporters say students save money and have the book on day one. And many students say they are happy with it. Critics say the opt-out is easy to miss, and that it shuts out cheaper used and rented copies. And if the graded homework lives on the platform, opting out can leave a student unable to do it.
+
+#### The Money
+So who owns the machine? In 2021, a private equity firm, Platinum Equity, bought McGraw Hill for about four and a half billion dollars. It bought it from another private equity owner, Apollo. When Apollo bought it in 2013, less than a quarter of revenue was digital. By 2021, more than sixty percent was. In July 2025, it sold shares to the public at seventeen dollars each. Platinum still controls about eighty-six percent of the votes. In its last financial year, McGraw Hill took in two point one billion dollars. About sixty-eight percent of it came from digital products. The cost of actually making what it sold was about four hundred million. Around nineteen cents per dollar, before wear on its assets. The college business grew twelve percent, to eight hundred and seventy-nine million dollars. And it earned three hundred and ninety million, before interest, tax, and wear. That is the forty-four cents. It calls itself one of the top two providers of college learning materials in America. It says it serves about eighty-one percent of America's colleges and universities. And about twenty-six point seven million people paid for its digital products last year. But here is the catch. After everything, the whole company kept just thirty-five million dollars of profit. It carries about two point six billion dollars of debt, and the lenders get paid before the owners. Rich margins in the college business. A thin profit for the whole company, once the debt is served.
+
+#### The Fight
+But the model has enemies. And the biggest one was the government. In 2024, the Education Department proposed flipping the rule. Students would have to opt in, not opt out. Publishers and college stores pushed back hard. The publishers' trade group said it could cause chaos. On the twenty-sixth of December, 2024, the department ended the process. The opt-out stayed. But it warned that if colleges don't follow the rules, it may propose more limits. McGraw Hill still warns investors that an opt-in rule would hurt its college revenue. The other enemy is piracy. In one survey, about eleven percent of students admitted to getting at least one course book in unauthorised ways. Another early finding said forty-one percent of students who opted out of these programs admitted to using pirated copies. McGraw Hill says copying may have contributed to falling college sales in past years. And there is a new threat. It warns that students may see AI tools as a strong alternative to what it sells. That is why the code matters so much. A pirated PDF can copy the reading. It cannot hand in your graded homework.
+
+#### The Idea
+So, why are college textbooks so expensive? On average, students spend less than they used to. That part is true. What changed is that you stopped buying a book, and started renting a key. A key that the college adds to your bill, that expires, and that can't be sold back. The price went down. The power went up. So next time a syllabus lists a code, check your bill, and check the opt-out date. Next: who really gets the money from a box of Girl Scout cookies. Subscribe to Knoveo for the businesses hiding in plain sight.
+
+### Sources
+1. McGraw Hill, Connect access code and purchase FAQ
+2. National Association of College Stores, Student Watch report (July 2026)
+3. McGraw Hill, fiscal 2026 annual report (Form 10-K); figure worked out by Knoveo (adjusted EBITDA)
+4. US Bureau of Labor Statistics, The Economics Daily (2021) (July 2011 to March 2018)
+5. McGraw Hill, fiscal 2026 annual report (Form 10-K, year to 31 March 2026)
+6. McGraw Hill, Connect product page
+7. US Bureau of Labor Statistics, The Economics Daily (2021)
+8. US Department of Education cash management rule (effective July 2016), as described by NASFAA and SPARC
+9. memo from college negotiators to the US Department of Education (March 2024)
+10. Community College Daily, opinion by a college leader (2024)
+11. EdSurge (July 2024); SPARC
+12. EdSurge (July 2024); SPARC; Inside Higher Ed (2024)
+13. Platinum Equity, completion announcement (August 2021)
+14. McGraw Hill, announcement of the sale by Apollo funds to Platinum Equity (2021)
+15. McGraw Hill, fiscal 2026 annual report (Form 10-K); figure worked out by Knoveo
+16. McGraw Hill, fiscal 2026 annual report (Form 10-K, year to 31 March 2026) (segment adjusted EBITDA)
+17. McGraw Hill, fiscal 2026 annual report (Form 10-K, year to 31 March 2026) (face value of debt)
+18. Publishers Weekly (2024), quoting the National Association of College Stores
+19. US Department of Education notice (26 December 2024), as reported by SPARC and Publishers Weekly
+20. Publishers Weekly (January 2025), quoting the Department of Education
+21. McGraw Hill, fiscal 2026 annual report (Form 10-K, year to 31 March 2026) (risk factors)
+22. National Association of College Stores, Student Watch report (2022)
+
+
+## Where Does Girl Scout Cookie Money Go? One Council's Split
+
+Film title: How Girl Scout Cookies Make Money: Where Your $6 Really Goes
+Page: https://knoveo.com/stories/girl-scout-cookies/
+
+### The short answer
+A box of Girl Scout cookies costs $6. By one council's own published estimate (Girl Scouts of Kentuckiana, 2026 season), $1.52 pays the bakery, 73 cents stays with the troop, 43 cents pays for rewards and $3.32 is spent by the council on camps, member support, programs and its own costs. There is no national split, because 111 local councils each set their own price. The national organization, Girl Scouts of the USA, says it takes nothing from cookie sales and is paid a royalty by the bakers instead. Only two bakers are licensed today, down from 29 in 1948.
+
+### What we checked
+- By one council's 2026 estimate, a $6 box splits into $1.52 for the bakery, 73 cents for the troop, 43 cents for rewards and $3.32 for the council. (Source: Girl Scouts of Kentuckiana, 2026 season)
+- 111 local councils each set their own price, so there is no national split. (Source: Girl Scouts of the USA)
+- Girl Scouts of the USA says none of the money from cookie sales goes to it; it reported $12.2 million of royalty income in fiscal 2025 from all licensees, not broken out for cookies. (Source: Girl Scouts of the USA, fiscal 2025 accounts)
+- Two bakers are licensed today, Little Brownie Bakers and ABC Bakers, down from 29 in 1948. (Source: Girl Scouts of the USA; company histories)
+- The San Diego council sued the baker Ferrero; when the film was made, in November 2026, no ruling had been reported. (Source: San Diego council lawsuit and press release; Ferrero's response)
+
+### Questions
+**Where does the money from a $6 box of Girl Scout cookies go?**
+By one council's published estimate (Girl Scouts of Kentuckiana, 2026 season), $1.52 goes to the bakery, 73 cents to the troop, 43 cents to rewards and $3.32 is spent by the council. Other councils set their own prices and publish their own numbers, so there is no national split.
+
+**How much does a troop get per box of Girl Scout cookies?**
+In that one council's estimate, the troop keeps 73 cents of a $6 box. Other councils set their own amounts.
+
+**Who makes Girl Scout cookies?**
+Two licensed bakers: Little Brownie Bakers, in Louisville, Kentucky, and ABC Bakers, in North Sioux City, South Dakota. Each council chooses one of the two.
+
+**Why do some Girl Scout cookies have two names, such as Samoas and Caramel deLites?**
+Each baker has its own recipes and its own names. One sells Samoas and the other sells Caramel deLites.
+
+**Does Girl Scouts of the USA make money from cookie sales?**
+It says none of the money from cookie sales goes to it. It is paid a royalty by the bakers for the right to use the Girl Scout name.
+
+### The whole story
+
+#### Cold open
+This is a folding table, outside a supermarket. On it, a box of cookies. Six dollars. A neighbor stops. She pays. She takes the box. Now freeze that six dollars. And cut it open. The girl who made the sale keeps no cash at all. By one council's own numbers, her troop gets seventy-three cents. The company that baked the cookies gets a dollar fifty-two. And the famous national organization, whose name is on the box, says it takes nothing from the sale. So where does the rest go? And why are only two bakeries in America allowed to make these cookies? This is the business inside the box. This is the six dollar box.
+
+#### The Split
+Start with who you are actually paying. There are a hundred and eleven local councils across America. And each one sets its own price. So there is no national split. But some councils publish their own. This one comes from Girl Scouts of Kentuckiana, for a six dollar box in the 2026 season. One dollar fifty-two pays the bakery. Seventy-three cents stays with the troop, for trips, projects and adventures. Forty-three cents pays for rewards, the prizes a girl earns for selling. And three dollars thirty-two, more than half the box, is spent by the council itself. On what? Seventy-five cents keeps its camps and properties running. Sixty-nine cents pays for services and support for members. Forty-one cents funds adventures and programs for the girls. The rest covers things like recruiting, marketing, technology, fundraising, and the council's general bills. Other councils publish similar numbers. In southeastern Wisconsin, the baker and transport take twenty-four percent. In central Illinois, the cost of the sale is twenty-three. So only about a quarter of your money buys cookies. In Kentuckiana, the other four dollars forty-eight stays in scouting, close to home. Say a girl sells three hundred boxes. Her troop earns two hundred and nineteen dollars. The council, nine hundred ninety-six.
+
+#### The Brand
+Now look at who is missing from that split. Girl Scouts of the U.S.A. The national organization. The owner of the name on the box. It says none of the money from cookie sales goes to it. Not from you. Not from the councils. Instead, it is paid by the bakers. A royalty, for the right to use the Girl Scout name. So the money moves in a chain. You pay your local Girl Scouts. The council pays the baker. And the baker pays the brand. In its 2025 financial year, the national organization reported twelve point two million dollars of royalty income. That figure covers every company that licenses the name. It is not broken out for cookies. It was about eight percent of the organization's operating revenue. Far more came from donations, and from membership dues.
+
+#### The Kitchen
+So why only two bakers? It did not start that way. In 1917, a troop in Muskogee, Oklahoma, baked cookies at home, and sold them in the high school cafeteria. In the nineteen twenties, girls baked sugar cookies with their mothers, and sold them door to door, in wax paper bags. The price: twenty-five to thirty-five cents a dozen. But the kitchens could not keep up. In 1934, the Philadelphia council became the first to sell cookies made by a commercial bakery. Two years later, the national organization began licensing bakers itself. By 1951, there were three kinds. A sandwich cookie. Shortbread. And chocolate mints, the cookie now called Thin Mints. In between came World War Two. Sugar, flour and butter ran short. So the girls sold calendars instead. After the war, the sale took off. By 1948, twenty-nine bakeries held a licence.
+
+#### 29 To 2
+Twenty-nine bakers. Then the number began to fall. By the nineteen sixties, there were fourteen. In 1978, the organization cut the list to four. Its stated aim: lower prices, and uniform quality, packaging and distribution. For the first time, every box looked the same, whoever baked it. By the early 1990s, only two bakers were left. A third came and went. Today, there are two again. One is Little Brownie Bakers, in Louisville, Kentucky. It has baked Girl Scout cookies there since 1974. For years it belonged to Kellogg. In 2019, Kellogg sold it, together with Keebler and Famous Amos, to Ferrero. The Italian company behind Nutella. The price for the whole package was one point three billion dollars. The other is A.B.C. Bakers. It says it has baked Girl Scout cookies since 1937. Its bakery is in North Sioux City, South Dakota. Each council chooses one of the two. And that is why your favorite cookie may have two names. Each baker has its own recipes, and its own names. One sells Samoas. The other sells Caramel deLites.
+
+#### The Model
+Step back, and look at the shape of this business. At the top: a brand owner. It bakes no cookies, and it sells no cookies. It licenses its name. Two manufacturers make the product. A hundred and eleven regional distributors buy it, set the price, and keep the largest share. And the selling is done by the girls themselves, with parents and volunteers. They earn rewards and troop funds, not wages. The organization calls it the largest girl-led entrepreneurial program. There are no cookie stores. And the season runs for only a few months a year. The bakers cannot even sell the cookies directly to grocery stores. That could take away from the girls' own sale. As of 2021, the system normally sold about two hundred million boxes a year. That is roughly eight hundred million dollars.
+
+#### The Squeeze
+But a system with only two suppliers has a weak point. A council cannot shop around. If its baker raises the price, there is exactly one alternative. And the price has been rising. Girl Scouts of Southern Arizona says the bakers' price to councils is up fifty-four percent since 2019. A council then has three choices. Charge you more. Give its troops less. Or cut its own budget. In 2021, the pandemic showed who carries the risk. Councils order their cookies months ahead. That spring, about fifteen million boxes went unsold. Around twelve million never left the bakers, who were left to sell or donate them. Around three million sat with the councils. Then came a dispute that shows how exposed a council can be. Girl Scouts San Diego says it had a four-year, fixed-price contract with Little Brownie Bakers, signed in 2021. According to its lawsuit, before the final year the baker demanded a twenty-two percent price increase, and pointed to the soaring price of cocoa. The council says the final year of the deal was then cancelled. It switched bakers in a hurry. It says it lost more than one point one million dollars, and cut twenty-five jobs. For that council, the lawsuit says, cookies bring in more than seventy percent of revenue. In March 2026, it sued Ferrero in federal court. Ferrero said it does not comment on ongoing litigation. When this film was made, in November 2026, no ruling had been reported.
+
+#### Online
+But the folding table itself is starting to change. Since 2014, girls have also sold through their own online store, called Digital Cookie. In March 2026, a Girl Scouts executive said digital sales had brought in more than forty percent of cookie revenue in the previous season. And in January 2027, two new products go on sale that skip the table completely. They are sold only online. One is an allergy-friendly cookie. The other is a cookie for dogs.
+
+#### The Idea
+So what are you really buying, at that folding table? By one council's numbers, about a dollar fifty of cookies. And about four dollars fifty of camps, troop trips, volunteers, and the office that holds it all together. The cookie is not really the product. The cookie is how a youth organization pays its bills. So next time you pass the table, you will know where your six dollars goes. If you enjoyed this, subscribe. Next: the gift card rack, and the three companies it pays.
+
+### Sources
+1. Girl Scouts of Kentuckiana, "What's in a Box?" (estimate for 2026, published November 2025)
+2. Girl Scouts of the USA, Cookies FAQ
+3. Girl Scouts of Kentuckiana, "What's in a Box?" (estimate for 2026, published November 2025); the council's ten lines added up by Knoveo
+4. Girl Scouts of Wisconsin Southeast, 2026 family guide; Girl Scouts of Central Illinois, "How the Cookie Crumbles"
+5. Girl Scouts of Kentuckiana, "What's in a Box?" (estimate for 2026, published November 2025) ($1.52 of $6)
+6. Girl Scouts of Kentuckiana, "What's in a Box?" (estimate for 2026, published November 2025) (300 boxes at $0.73, $1.52 and $3.32)
+7. Girl Scouts of the USA, audited financial statements, fiscal 2025: royalty income $12,211,000
+8. Girl Scouts of the USA, audited financial statements, fiscal 2025
+9. Girl Scouts of the USA, audited financial statements, fiscal 2025 ($12.2M of $148.6M)
+10. Girl Scouts of the USA, audited financial statements, fiscal 2025: $12.2M, $38.0M and $52.7M
+11. Girl Scouts of the USA, "Girl Scout Cookie History"
+12. Girl Scouts of the USA, "Girl Scout Cookie History" (calendars: 1944)
+13. Girl Scouts of the USA, "Girl Scout Cookie History"; Cookies FAQ
+14. Fortune (April 2019)
+15. ABC Bakers
+16. Girl Scouts of the USA, audited financial statements, fiscal 2025 (note 1)
+17. Associated Press (June 2021)
+18. NPR and the Associated Press (June 2021)
+19. Girl Scouts of Southern Arizona, 2026 cookie resources (2019 price = 100)
+20. Girl Scouts San Diego lawsuit, as reported by The San Diego Union-Tribune (March 2026)
+21. Girl Scouts San Diego, press release (4 March 2026)
+22. Girl Scouts San Diego lawsuit, as reported by The San Diego Union-Tribune (March 2026); Girl Scouts San Diego, press release (4 March 2026)
+23. Corp! Magazine (March 2026)
+24. Marketplace (10 March 2026), quoting Girl Scouts of the USA
+25. Girl Scouts of the USA, 2027 cookie news
+
+
+## How Does GoodRx Make Money If the Coupon Is Free?
+
+Film title: How Does GoodRx Make Money? The Pharmacy Pays the Fee
+Page: https://knoveo.com/stories/goodrx/
+
+### The short answer
+When you use a free GoodRx coupon, the pharmacy pays a fee on that sale to a middleman, a pharmacy benefit manager (PBM), and the PBM passes part of that fee to GoodRx. In 2025 those coupon fees were $544 million of GoodRx's $796.9 million revenue (68%). GoodRx does not set the prices; it collects the prices PBMs have negotiated with pharmacies. Drug makers are now its fastest-growing customer: in the third quarter of 2026, Pharma Direct revenue was $83.6 million, up 93%, while coupon fees fell 20%.
+
+### What we checked
+- In 2025, coupon fees were $544 million of GoodRx's $796.9 million revenue, at a company with 697 employees. (Source: GoodRx Holdings annual report for 2025 (Form 10-K))
+- GoodRx's annual report says the PBM receives a portion of the price the consumer paid, and GoodRx gets a percentage of that or a fixed payment. (Source: GoodRx Holdings annual report for 2025 (Form 10-K))
+- In Q3 2026, Pharma Direct revenue was $83.6 million (up 93%) and coupon fees fell 20% to $101.6 million. (Source: GoodRx third-quarter 2026 results)
+- On GoodRx's own page for one common generic, read 6 December 2026, the average retail price was $66.87 and the lowest coupon price $8.14. (Source: goodrx.com, price page read 6 December 2026)
+- In 2022 one grocery chain limited the GoodRx discounts it would accept on some drugs. (Source: Drug Channels (24 May 2022))
+
+### Questions
+**How does GoodRx make money?**
+Mostly from fees. When you use a free coupon, the pharmacy pays a fee to a pharmacy benefit manager (PBM), and the PBM passes part of it to GoodRx. Drug makers also pay it through Pharma Direct.
+
+**Is GoodRx really free?**
+For the shopper, the coupon is free. GoodRx is paid by the companies in the middle of the sale, not by you at the counter.
+
+**Who pays GoodRx when I use a coupon?**
+The pharmacy pays a fee to the PBM that set the coupon price, and the PBM passes part of it on to GoodRx.
+
+**Why does the same prescription have different prices at different pharmacies?**
+Because PBMs negotiate different prices with different pharmacies. GoodRx does not set them; it collects and shows them. Prices change daily and by place.
+
+**What is Pharma Direct?**
+GoodRx's business with drug makers, who pay it to reach patients. It grew 93% in the third quarter of 2026 to $83.6 million.
+
+### The whole story
+
+#### Cold open
+A pharmacy counter. The price: $66.87. The customer holds up a free GoodRx coupon on her phone. Now it's $8.14. She paid nothing for that coupon. And the pharmacy didn't offer it. But watch the till. Part of her money goes straight back out. In Britain, where a prescription costs one flat charge, or nothing at all, this would look absurd. In America, about five million people do it every month. So who gets that money? And why would a pharmacy pay to charge you less? At the end of 2025, GoodRx had fewer than 700 employees. That year, it took in almost 800 million dollars. This is how GoodRx makes money. And why the pharmacy pays the fee.
+
+#### The Free Coupon
+Start with the coupon. GoodRx is an app and a website. You type in a prescription, and it shows you a price and a coupon code. You show the code at the pharmacy, and pay the lower price. In the company's words: absolutely no cost and no catch. It isn't insurance. And GoodRx says you can't combine it with your insurance. It's one price or the other. The company says it's accepted at more than 70,000 pharmacy locations. And the prices in the opening are real. In early December 2026, GoodRx's own page for one common generic listed an average retail price of $66.87. And, with its coupon, a price as low as $8.14. GoodRx calls that 88 percent off. Many American health plans reset their deductibles on January first. So every January, more people meet the full price at this counter. But that raises a strange question. How can the same tablets have two prices at the same counter?
+
+#### One Pill, Many Prices
+Because in America, a prescription doesn't have one price. It has dozens. There's the pharmacy's own cash price. The one on the till if you just walk in. And then there are the prices negotiated by pharmacy benefit managers. PBMs. A PBM is the middleman that runs the drug side of a health plan. It negotiates prices with pharmacies for the plan's members. Dozens of them also keep a second price list, for people paying without insurance. GoodRx doesn't set any of those prices. It says so itself. It collects them. Its annual report says its platform processes more than 420 billion pricing data points every day. Then it shows you a low one, and hands you the code that unlocks it. And the gaps can be wide. In early December 2026: one page, one zip code, the same 30 tablets. $7.74 at one pharmacy. $9.73 at another. $26.66 at a third. So the coupon isn't a gift from GoodRx. It's a ticket into somebody else's negotiated price. But a ticket has a ticket seller. And the ticket seller gets paid.
+
+#### Follow The Money
+Therefore, follow one coupon, and watch which way the money runs. Step one. You pay the pharmacy the coupon price. $8.14. Step two is the surprise. The pharmacy doesn't keep all of it. Because you used the middleman's price, the middleman charges the pharmacy a fee on that sale. GoodRx's annual report puts it plainly: the PBM receives a portion of the price that the consumer paid. Step three. The middleman passes part of that fee to GoodRx. A percentage of it, or a fixed payment. So the money runs backwards. Out of the pharmacy's till, through the middleman, to the company that sent you in. No coins actually fly, of course. It's settled later, between the companies. How big is GoodRx's share? In 2022, the trade publication Drug Channels put it at about 15 percent of what the patient pays. And step four is the clever one. When you come back for a refill, it happens all over again. One coupon. A fee on every refill.
+
+#### The Size
+Now multiply that by millions of prescriptions. In 2025, GoodRx took in $796.9 million. $544 million of it came from these coupon fees. 68 percent. The rest is subscriptions, and one fast-growing line we'll come back to. The company that earned it had 697 employees. That's about $1.14 million of revenue per person. It doesn't make the pills, and it doesn't fill the prescription. Per active user, that works out at about 8 dollars a month in coupon fees. On a product its users get for free. But big revenue isn't big profit. By its own adjusted measure, before interest, tax and depreciation, GoodRx earned $270.5 million. After everything, net income was $30.4 million. One reason: a free coupon only works if people know it exists. Sales and marketing took 42 cents of every revenue dollar.
+
+#### The Pharmacy'S Side
+But why would a pharmacy put up with a fee on its own sale? One reason is the customer. GoodRx's annual report says pharmacies can lose fewer walk-away patients, and gain foot traffic. A sale at a thin price can beat no sale at all. The other reason is the network. The discount price belongs to the middleman, and the pharmacy has signed up to the middleman's network. But pharmacies do push back. In 2022, one grocery chain limited the discounts it would accept on some drugs. GoodRx said that chain was less than 5 percent of its pharmacies, but almost a quarter of its coupon revenue. The press reported it was Kroger. GoodRx's annual report doesn't name it. That year showed who holds the power. GoodRx owns the app. The pharmacies own the counters. Therefore, from 2022, GoodRx began signing contracts directly with some pharmacies. It still got harder. In 2025, pharmacies closed, one large chain went bankrupt, and monthly users fell from 6.4 million to 5.3 million. Coupon revenue fell 6 percent.
+
+#### The Second Customer
+But here's the twist. While the coupon business shrinks, GoodRx keeps growing. Because it found a second customer. The drug makers. Companies that make brand-name medicines pay GoodRx to advertise, and to put their own savings offers in front of you, at the moment you're checking a price. GoodRx calls it Pharma Direct. In 2025, it brought in $151.4 million, up 41 percent. Then, in the third quarter of 2026, it nearly doubled. $83.6 million, up 93 percent. Over the first nine months of 2026, it brought in $227.3 million. More than double the same months of 2025. In that same quarter, coupon fees fell 20 percent, to $101.6 million. In that quarter, the famous free coupon was less than half of GoodRx's revenue. So the money that used to come out of pharmacy tills now comes, more and more, from the companies that make the drugs.
+
+#### The Fine Print
+A business built on health and prices draws scrutiny. Three things to know. One. In 2023, the Federal Trade Commission alleged that GoodRx had shared users' health information with advertising platforms, despite its privacy promises. GoodRx settled. It agreed to pay a $1.5 million penalty, under an order that bars it from sharing health data for advertising. Two. Since 2023, some drug plans apply GoodRx's prices automatically at the counter. Independent pharmacies have sued GoodRx and four PBMs over it. They allege the program fixes what pharmacies are paid. GoodRx and the PBMs have asked the court to dismiss the case. In December 2026, we found no ruling. Three. In November 2026, GoodRx restated two quarters of that year, over the timing of some Pharma Direct revenue.
+
+#### The Idea
+So look at that counter one more time. The pharmacy pays a fee to be chosen. The drug maker pays to be seen. And the coupon is free, because what's really being delivered is you: a customer, walking up to the counter. Next: the thrift store chain that measures its business by the pound. Subscribe to Knoveo for the businesses hiding in plain sight.
+
+### Sources
+1. Example: goodrx.com page for one common generic, read 6 Dec 2026 (average retail price; lowest coupon price)
+2. GoodRx third-quarter 2026 results (24 November 2026): monthly active consumers, 4.9 million
+3. GoodRx annual report for 2025 (Form 10-K)
+4. goodrx.com, 'How GoodRx works' (December 2026)
+5. GoodRx annual report for 2025 (Form 10-K): dozens of PBMs maintain cash networks and prices
+6. goodrx.com page for one common generic, one ZIP code, read 6 Dec 2026 (free-coupon prices)
+7. GoodRx annual report for 2025 (Form 10-K): “fees that PBMs charge to pharmacies”
+8. Drug Channels (May 2022); an overall average, not a rate card
+9. GoodRx annual report for 2025 (Form 10-K); figure worked out by Knoveo
+10. GoodRx (May 2022), as reported by Drug Channels
+11. GoodRx third-quarter 2026 results (24 November 2026)
+12. GoodRx third-quarter 2026 results (24 November 2026); share worked out by Knoveo
+13. Federal Trade Commission press release (1 February 2023)
+14. GoodRx annual report for 2025 (Form 10-K); US District Court, District of Rhode Island (MDL No. 3148); NCPA (7 May 2026)
+15. Sources: US District Court, District of Rhode Island (MDL No. 3148); NCPA (7 May 2026)
+
+
+## Why Are Snap-on Tools So Expensive? The Truck and the Loan
+
+Film title: Why Are Snap-on Tools So Expensive? The Truck Is Also a Bank
+Page: https://knoveo.com/stories/snap-on/
+
+### The short answer
+A Snap-on 3/8-inch ratchet lists at $162.50; a store-brand ratchet the same size was $29.97 (both read in December 2026). Part of the price is the tool, part is the truck that brings it to the repair shop every week, and behind the truck is a lender: at the end of 2025, technicians and shop owners owed Snap-on's credit arm about $1.96 billion, at an average yield of 17.6% across the portfolio. Lending brought in $281.8 million of operating earnings, about a fifth of the company's total.
+
+### What we checked
+- Snap-on counts about 4,700 routes worldwide (about 3,400 in the US), about 95% run by franchisees. (Source: Snap-on fiscal 2025 annual report (Form 10-K))
+- Finance receivables were about $1.96 billion at the end of 2025, at an average yield of 17.6% across the portfolio. (Source: Snap-on fiscal 2025 annual report (Form 10-K))
+- Financial Services brought in $412.9 million of revenue and $281.8 million of operating earnings in 2025. (Source: Snap-on fiscal 2025 annual report (Form 10-K))
+- Snap-on began in Milwaukee in 1920 with "Five do the work of Fifty": five handles and ten sockets that snap on. (Source: Snap-on company history)
+- $82.9 million was written off in 2025, partly offset by recourse from franchisees. (Source: Snap-on fiscal 2025 annual report (Form 10-K))
+
+### Questions
+**Why are Snap-on tools so expensive?**
+You pay for the tool, for a store that drives to the repair shop every week, and, if you choose it, for credit. Gross margin was 50.3% in 2025.
+
+**Why is it called Snap-on?**
+In Milwaukee in 1920, the first set was five handles and ten sockets that snap on to each other: "Five do the work of Fifty".
+
+**Who owns the Snap-on truck?**
+Usually a franchisee. About 95% of Snap-on's routes are run by franchisees who buy at a discount from list price and set their own prices.
+
+**How much do customers owe Snap-on's credit arm?**
+About $1.96 billion at the end of 2025.
+
+**What interest rate does Snap-on charge?**
+The annual report gives a 17.6% average yield on the whole portfolio. It does not publish the rate quoted to any one customer.
+
+### The whole story
+
+#### Cold open
+Every week, a truck full of tools pulls up at this repair shop. On board: a Snap-on ratchet. List price, about a hundred and sixty-two dollars. A ratchet the same size, at a hardware store: twenty-nine ninety-seven. But a mechanic doesn't have to pay for tools like this all at once. It can be a little every week, when the truck comes back. That's the clue. This truck is a shop. Behind it, there's a lender. Mechanics and shop owners owe its credit arm almost two billion dollars. So why are Snap-on tools so expensive? And what is the truck really selling?
+
+#### The Truck
+Start with the truck. Snap-on doesn't wait for mechanics to come to a store. The store drives to them. Its annual report counts about four thousand seven hundred routes around the world. About three thousand four hundred of them are in the United States. A route is a list of calls: the places where technicians work. And the truck generally shows up at each one every week. Why does that matter? Because technicians typically own their hand tools themselves. Their tools are how they earn a living. And the store that sells them is parked outside, at work. Snap-on's own word for it is a showroom on wheels. By the company's count, there are more than eighty-five thousand items in the product line. No trip to a store. No waiting for a parcel. Just a weekly knock on the door. Snap-on sells in more than a hundred and thirty countries. But the truck division alone brings in about thirty-eight percent of its revenue.
+
+#### Five Do The Work Of Fifty
+But it didn't start with a truck. It started with a wrench that came apart. Milwaukee, 1920. An engineer named Joseph Johnson, and his co-worker William Seidemann. They made sets of five handles and ten sockets. Any socket snapped on to any handle. Five handles, ten sockets, fifty combinations. The slogan: five do the work of fifty. And that's the name. The sockets snap on. Two more men, Stanton Palmer and Newton Tarble, were brought in to sell it. By 1925, there were seventeen branches, and a hundred and sixty-five salesmen selling directly to mechanics. Then came the Great Depression. Mechanics needed tools, and many couldn't pay up front. So the company started something it called Time Payment. By its own account, it was the first tool company to offer credit. So the loan is almost as old as the wrench. In the 1940s, tools were in short supply. Salesmen started delivering them from their own cars, station wagons and vans. The company says that's when the salesman became an independent businessman. In the 1960s, the lending got a company of its own: Snap-on Credit. In 1965, the vans crossed the Atlantic, with a new branch in Kettering, in England. And in 1990, Snap-on converted the business to franchising.
+
+#### Who Owns The Truck
+Which brings us to the twist. The truck doesn't belong to Snap-on. Only about five percent of routes are run by the company itself. The rest belong to franchisees. Independent owners, each with a route of their own. By Snap-on's count, there are more than four thousand six hundred of them, each with a protected list of calls. The franchisee buys or leases the truck, and fills it with stock. Snap-on's own estimate for starting a route runs from about two hundred and twenty-three thousand dollars, to more than five hundred thousand. The franchisee buys tools from Snap-on at a discount from the suggested list price. And resells them at prices the franchisee sets. So that hundred and sixty-two dollars is a list price. What you pay on the truck is up to the franchisee. In other words, Snap-on sells to the truck. The truck sells to the mechanic. And if the franchisee needs money to get started, Snap-on's credit company offers van leases and business loans. So the lending can start before a single wrench is sold.
+
+#### The Price
+So, the price. Is a Snap-on ratchet worth more than five times the other one? Mechanics argue about that, and no company filing can settle it. What a filing can show is where the money goes. In 2025, Snap-on sold four point seven billion dollars of tools, equipment and diagnostics. Making all of it cost about half of that. The gross margin was fifty point three percent. That left two point four billion dollars of gross profit. So about half of every sales dollar is left after the factory. That isn't all profit. It has to pay for selling, engineering, and running the company. After those costs, Snap-on kept about twenty-two cents of each sales dollar as operating profit. And the franchisee needs a margin as well, to run a store that drives to your door. Therefore, part of the price is the tool. And part of it is the truck that brings it. The division that supplies the trucks, the Snap-on Tools Group, had sales of one point nine six billion dollars in 2025. It earned about four hundred and twenty-six million.
+
+#### The Bank Inside
+But there's another business in the annual report. And it doesn't make anything. It's called Financial Services. It lends. A customer can spread a purchase over an extended-term payment contract. Snap-on's credit company carries the loan. The annual report is clear about one thing. Whether to finance through Snap-on is solely the customer's choice. And many do choose it. At the end of 2025, technicians and shop owners owed one point nine six billion dollars. The average contract runs about four years. And the average yield is seventeen point six percent. That is the return across the whole portfolio. It isn't a rate quoted to any one customer. To picture it, take five thousand dollars over four years, at that average. It works out to about a hundred and forty-six dollars a month. About seven thousand dollars in all. Now add it all up. In 2025, lending brought in about four hundred and thirteen million dollars of revenue. And about two hundred and eighty-two million dollars of operating profit. As reported, that's about sixty-eight cents of every lending dollar. On tools and equipment, it was twenty-two. That's about a fifth of everything Snap-on earned from its operations. Look at it beside the other divisions. Lending earned more than the entire Commercial and Industrial group. And there's a second loan book: five hundred and sixty million dollars in longer contracts, including loans to the franchisees themselves. For ten years, from 1999, Snap-on shared its credit company with a finance partner. Since 2009, it has owned all of it. Most of the profit still comes from selling tools and equipment. But the bank is no side business. Franchisees keep customer accounts of their own, too. Snap-on's paperwork calls them revolving accounts, but its annual report doesn't describe their terms.
+
+#### When Payments Stop
+But a lender has a problem that a toolmaker doesn't. Some people stop paying. At the end of 2025, about sixty-nine million dollars of those loans were thirty days or more past due. Loans are generally written off once they are a hundred and twenty days past due. During the year, Snap-on wrote off about eighty-three million dollars. And recovered about eleven. That's roughly four percent of the loan book, in one year. And here's a detail from the notes. Write-offs are partially offset by recourse from franchisees. In plain words: when a customer's loan goes bad, part of the loss can come back to the person driving the truck. So the franchisee sells the tool, knows the customer, and shares the risk. A weekly visit is a sales call. It's also a lender seeing its borrower, every single week.
+
+#### The Truck In 2026
+But lately, the truck has been the slow part. In 2025, Snap-on's sales were nearly flat, up less than one percent. And new loans fell by five point two percent. Then, in the third quarter of 2026, Tools Group sales dropped to four hundred and seventy-one point five million dollars, from five hundred and six million a year earlier. The CEO pointed to a sharp rise in diesel prices. Franchisees cut their inventories, he said, while demand from technicians stayed stable. The lending barely moved: about sixty-eight million dollars of profit in the quarter, against sixty-nine a year earlier. A store on wheels has a fuel bill. And in 2026, it showed.
+
+#### The Idea
+So, why are Snap-on tools so expensive? You're paying for the tool. For a store that drives to you every week. And, only if you choose it, for the loan. The wrench is the product. The truck is the shop. And the bank rides along. Next on Knoveo: the free pharmacy coupon, and who really pays for it. Subscribe to Knoveo for the businesses hiding in plain sight.
+
+### Sources
+1. shop.snapon.com, item FR80, list price read December 2026
+2. Sources: shop.snapon.com (FR80); homedepot.com (Husky H38FPRAT). Prices read December 2026
+3. Snap-on, fiscal 2025 annual report (Form 10-K)
+4. US Bureau of Labor Statistics, Occupational Outlook Handbook (2026)
+5. Snap-on franchise pages (snapon.com), read December 2026
+6. Snap-on, company history (snapon.com)
+7. Snap-on, company history (snapon.com); 5 x 10 = 50 is Knoveo's arithmetic
+8. Snap-on, fiscal 2025 annual report (Form 10-K); figure worked out by Knoveo
+9. Illustration by Knoveo at the 17.6% average yield; not a quoted offer. Source: Snap-on, fiscal 2025 annual report (Form 10-K)
+10. Snap-on franchise transfer documents (snapon.com)
+11. Snap-on, third-quarter 2026 results (22 October 2026)
+
+
+## How Do Thrift Stores Make Money? Is Value Village a Charity?
+
+Film title: How Thrift Stores Make Money: One Chain Buys Your Donation
+Page: https://knoveo.com/stories/thrift-stores/
+
+### The short answer
+At the largest for-profit thrift chain in the US and Canada, Savers Value Village (Savers in much of the US, Value Village in Canada and the Pacific Northwest), the store buys your donation from a charity. The non-profit partner is paid a contract rate whether or not the item ever sells, and the company turns each pound it processes into about $1.47 of retail sales (fiscal 2025). From 2021 to 2025 it says it paid those partners about $534 million. No per-pound rate to charities is published.
+
+### What we checked
+- Savers Value Village calls itself "the largest for-profit thrift operator in the United States and Canada". (Source: Savers Value Village annual report for fiscal 2025 (Form 10-K))
+- It turned each pound processed into about $1.47 of sales and 68 cents of cost in fiscal 2025. (Source: Savers Value Village annual report for fiscal 2025)
+- It says it paid its non-profit partners about $534 million from 2021 to 2025. (Source: Savers Value Village annual report for fiscal 2025)
+- Washington's Supreme Court ruled for the company on 23 February 2023; in October 2023 a judge ordered the state to pay nearly $4.3 million of its fees and costs. (Source: Washington Supreme Court, State v. TVI, Inc.; Associated Press (18 October 2023))
+- Minnesota settled in 2015 for $1.8 million to charities, with no admission of fault. (Source: InvestigateWest (27 October 2015))
+
+### Questions
+**How do thrift stores make money?**
+At Savers Value Village, by buying donated goods from non-profit partners at a contract rate and selling them in its stores. Each pound processed turned into about $1.47 of sales in fiscal 2025.
+
+**Is Value Village a non-profit? Is Savers a charity?**
+No. Its annual report calls it "the largest for-profit thrift operator in the United States and Canada". Where the law requires, it registers as a professional fundraiser.
+
+**Does the charity get paid for my donation?**
+Yes, at a contract rate, whether or not the item sells. The company says it paid partners about $534 million from 2021 to 2025. No per-pound rate is published.
+
+**What happened in the Washington lawsuit against Value Village?**
+The state sued in 2017, won part at trial in 2019, lost on appeal in 2021 and lost in its Supreme Court in February 2023. A judge then ordered the state to pay nearly $4.3 million of the company's fees and costs.
+
+### The whole story
+
+#### Cold open
+You drop a bag of old clothes at the thrift store door. It feels like giving. But this store is not the charity. It's a for-profit company. And it buys your bag, from a charity. And the charity is paid whether or not anything in it ever sells. One state sued over how that looks. In 2023, its own Supreme Court ruled for the company. And the state was ordered to pay nearly four point three million dollars of the company's legal bills. This is how thrift stores make money. And what one pound of your old clothes is worth.
+
+#### The Store
+Start with the name on the building. The company is called Savers Value Village. In much of the United States, the sign says Savers. In Canada and the Pacific Northwest, it says Value Village. At the start of 2026, it had three hundred and sixty-seven stores. A hundred and seventy-nine in the U.S., a hundred and seventy in Canada, and eighteen in Australia. In its annual report, it calls itself the largest for-profit thrift operator in the United States and Canada. For-profit. Its own words. And yet, type its name into Google, and the first suggestion asks: is Value Village a non-profit? It's an easy mistake to make. The best-known thrift name in America, Goodwill, is a network of non-profits. And in Britain, a charity shop is usually run by the charity itself. This model is different, and it's old. In 1954, a twenty-four-year-old named William Ellison opened a thrift shop in San Francisco's Mission District. A local charity owned that store. He financed it, and he managed it. Seventy years on, that arrangement is a contract.
+
+#### The Deal
+So here is the deal at the door. When you hand over your bag, the company accepts it on behalf of a non-profit partner. Where the law requires it, the company registers as a professional fundraiser. Then it pays that non-profit for the goods, at a rate set by contract. A court record describes how. Per pound, or per item, for everything donated, whether or not it can be sold in the store. So the charity doesn't need a shop, or staff, or luck. It gets a check either way. From 2021 to 2025, the company says it paid its non-profit partners about five hundred and thirty-four million dollars. That's roughly a hundred and seven million dollars a year, on average. And these partnerships last. The average one is about twenty years old. But notice what the charity does not get: a share of what the store sells. Its payment is set when the bag arrives, not when the jeans sell. And your bag is the cheapest supply there is. By contract, goods donated at its own doors cost the company less than goods from any other channel. In 2025, those doors and its own drop-off stations brought in seventy-eight percent of everything it processed.
+
+#### The Back Room
+Therefore, everything depends on what happens behind that door. Because the back room of a thrift store isn't a stock room. It's a factory. In 2025, this company processed one point one billion pounds of other people's things. Every bag is opened, sorted, and priced. Each store puts out about thirty-seven thousand items, every week. The average price tag: about five dollars. And the stock turns over more than fifteen times a year, so the racks never look the same twice. Shoppers bought about three hundred and fifteen million items in 2025. Some of the sorting has left the store. At the start of 2026, six off-site plants were processing clothes for its stores, and nineteen machines were identifying, pricing and sorting books. But a factory like this can't count in shirts. A shirt and a toaster don't compare. So the company counts in pounds.
+
+#### One Pound
+Therefore, put one pound on the scale. In 2025, each pound the company processed turned into a dollar forty-seven of retail sales. It calls that number its sales yield, and it reports it to investors every quarter. By the third quarter of 2026, it was a dollar fifty-three. Now the cost. Getting that pound from the door to the rack cost sixty-eight cents. And most of that isn't the clothes. About sixty-one percent of it is people: the staff who turn a bag into stock. That's about forty-two cents of labor in every pound. The other twenty-six cents covers everything else on that line, including what the company pays for the goods. The annual report gives no rate per pound for what the charities receive. So a pound that cost sixty-eight cents brings in about a dollar forty-seven. The gap, roughly seventy-nine cents, is not profit. It has to pay for the stores. The rent, the cashiers, the lights, the head office. That's the whole business on one scale. Buy in bulk. Sell by the piece.
+
+#### What Doesn'T Sell
+But there's a catch. A lot of what's donated never sells in the store. In the Washington case, the court record put it at about three-quarters of donated items. That figure is from a trial in 2019. The company doesn't publish one today. What can't be sold in the store is sold again, in bulk, to wholesale buyers. The court described where it goes: overseas second-hand markets, and recyclers. But it's a small business. In 2025, wholesale brought in seventy-seven million dollars, under five percent of sales. Remember the deal, though. The charity was paid for those pounds too. And the company says that in five years, it kept more than three point six billion pounds out of landfills.
+
+#### The Lawsuits
+So if the charity is paid, and the clothes are reused, why did two states sue? Mostly, the fight was about impressions. What do donors and shoppers think they are supporting? In May 2015, Minnesota's attorney general sued. A month later, the company settled. One point eight million dollars to charities, clearer disclosure, and no admission of fault. Then Washington, the company's home state. In December 2017, its attorney general sued too. The state alleged that the marketing gave the impression the company was itself a charity, and that shopping there benefited charities. In 2019, a trial judge agreed with the state on three claims. In 2021, the Court of Appeals reversed that. And on February 23rd, 2023, the state Supreme Court ruled for the company. Unanimously. Its reason: asking for charitable donations is speech protected by the First Amendment. The trial court had also found that the company made every disclosure the charity law required. Then came the bill. In October 2023, a judge ordered the state to pay nearly four point three million dollars of the company's fees and costs. The company said it would give more than a million of that to charities. The attorney general's office said the case had educated the public about the company's for-profit status, and that the fees came from a reserve fund, not from taxpayers. So the law sided with the company. And people are still asking Google the same question.
+
+#### The Money
+So where does the money end up? In 2025, the company sold one point six eight billion dollars of second-hand goods. After wages, rent, and sixty-two million dollars of interest on its debt, it kept twenty-two point six million in net income. That's less than a penny and a half of every sales dollar. And about three-quarters of the shares belong to funds run by Ares, a private-equity firm. The rest have traded in New York since June 2023.
+
+#### The Idea
+So the next time you're at that door, the useful question isn't whether the store is a charity. It isn't, and it says so. The question is who gets paid for your bag, and how. If you want a charity to get the most from it, ask the charity. If you just want your old jeans worn again, this is the machine that does it. Your bag was a gift when it left your hands. One step later, it was inventory. Next on Knoveo: another business you walk past every day. Subscribe to Knoveo for the businesses hiding in plain sight.
+
+### Sources
+1. Savers Value Village, annual report for fiscal 2025 (Form 10-K)
+2. Washington Supreme Court, State v. TVI, Inc. (23 February 2023)
+3. Associated Press (18 October 2023)
+4. Google search suggestions, checked 6 December 2026
+5. International Directory of Company Histories, vol. 15 (1996)
+6. Savers Value Village, annual report for fiscal 2025 (Form 10-K); figure worked out by Knoveo
+7. Savers Value Village, Impact and Sustainability Report release (October 2026)
+8. Savers Value Village, third-quarter fiscal 2026 results (November 2026)
+9. Washington Supreme Court, State v. TVI, Inc. (23 February 2023); figure from the 2019 trial record
+10. InvestigateWest (27 October 2015)
+
+
+## Propane Tank Exchange vs Refill: Why the Swap Holds 15 lb
+
+Film title: Propane Tank Exchange vs Refill: Why the Swap Holds 15 Pounds
+Page: https://knoveo.com/stories/propane-tank/
+
+### The short answer
+A swapped 20 lb grill tank holds 15 pounds of propane: Blue Rhino's website says its grill tanks "contain a net weight of 15 lbs." A refill station can fill the same tank to 20, up to a third more gas, and a refill usually costs less per gallon (U-Haul, which sells refills, said in 2026: about $3 to $4 a gallon, against $5 to $6 for an exchange). The exchange wins on convenience: more than 65,000 Blue Rhino locations, many open late, and an out-of-date tank is taken off your hands.
+
+### What we checked
+- Blue Rhino's website says its grill tanks contain a net weight of 15 lbs. (Source: Blue Rhino, "How much propane does Blue Rhino put in its tanks?")
+- U-Haul said in 2026 that a refill costs about $3 to $4 a gallon, against $5 to $6 for an exchange. (Source: U-Haul, "Propane refill vs exchange" (2026))
+- According to a 2014 FTC complaint, the tank's maximum capacity is 25 pounds and safety rules cap the fill at 80%, hence "20 lb". (Source: Federal Trade Commission complaint (March 2014))
+- The FTC said that in 2008 Blue Rhino and AmeriGas each cut the fill from 17 to 15 pounds without a matching cut in the wholesale price, and alleged they agreed that neither would give way to Walmart. (Source: Federal Trade Commission complaint (March 2014))
+- Both companies settled in October 2014 with no admission that the law was violated. (Source: FTC press releases (October 2014, January 2015); Blue Rhino decision and order)
+
+### Questions
+**How much propane is in an exchange tank?**
+15 pounds in a standard swapped grill tank. Blue Rhino's website says its tanks contain a net weight of 15 lbs.
+
+**Is it cheaper to refill or exchange a propane tank?**
+Usually to refill: U-Haul, which sells refills, said in 2026 that refills cost about $3 to $4 a gallon, against $5 to $6 for an exchange. The exchange is quicker and takes old tanks.
+
+**Why is a 20 lb propane tank not filled to 20 lb?**
+Twenty pounds is already a safety limit: the tank holds up to 25 pounds and rules cap the fill at 80%. Exchange tanks were filled to 17 pounds, then 15 from 2008.
+
+**What did the FTC say about Blue Rhino and AmeriGas?**
+In a 2014 complaint, the FTC alleged the two companies agreed that neither would give way to Walmart after they each cut fills to 15 pounds in 2008. Both settled in 2014 without admitting the law was violated.
+
+### The whole story
+
+#### Cold open
+Take a twenty-pound propane tank from the swap cage, and put it on a scale. The propane inside weighs fifteen pounds. It says so on the label. It used to be seventeen. In 2008, the two biggest swap companies cut it to fifteen, and kept the wholesale price where it was. Then the biggest retailer of those tanks said no. What happened next, the Federal Trade Commission alleged, was a secret agreement. This is propane tank exchange versus refill. And why a twenty-pound tank holds fifteen.
+
+#### The Cage
+Start with the cage. A gas grill needs a tank. And an empty tank used to mean finding a propane dealer, and waiting while it was filled. Billy Prim ran a regional fuel company in North Carolina. In 1989, he set swap cages outside some of his own convenience stores. His bet, as he tells it: charcoal grills were giving way to gas. In 1994, he launched the idea as a national brand: Blue Rhino. The name? By his account, he saw a rhino on a photo safari, and its sturdy build reminded him of a tank. The clever part was where the cages went. Five store chains, he says, sold about three-quarters of America's gas grills. Home Depot, Kmart, Lowe's, Sears and Walmart. He signed up all five. So wherever you bought the grill, the gas was waiting right outside. By early 2004, Blue Rhino was in more than twenty-nine thousand stores. That year, Ferrellgas bought it, for about three hundred and forty million dollars. Today, Ferrellgas counts more than sixty-five thousand Blue Rhino locations. And it lives by the weather. In 2026, Ferrellgas said a cold, wet Memorial Day, and heat advisories over the Fourth of July, both affected the swap business.
+
+#### The Loop
+But handing over your tank is only half of the trip. Your empty waits at the store until a delivery truck collects it. At a filling plant, tanks are inspected and sorted, then washed and repainted. Each one is filled on a scale, to a set weight, and then checked for leaks. So the tank you carry home is almost never the one you brought. And there's a date to check. US rules say a cylinder like this must be requalified within twelve years of the day it was made. After that, every five, ten or twelve years, depending on the test. The same federal guide says not to fill a cylinder with heavy rust, dents, or a leaking valve. A swap takes that problem off your hands. AmeriGas's listing at Home Depot says: we accept any tank, no matter the condition. So the cage sells two things besides gas. Speed, and a tank that somebody else has checked. Hold on to that. Because now we need to talk about the gas.
+
+#### Twenty Pounds
+Why is it called a twenty-pound tank? According to the FTC's complaint, a tank like this has a maximum capacity of twenty-five pounds of propane. But safety rules cap the fill at eighty percent. That's twenty pounds. The empty space is there on purpose. Liquid propane expands as it warms, and it needs the room. The US weights and measures office puts it simply: twenty pounds is the most propane the cylinder will safely hold. Since April 2002, a fire code that many states have adopted has required an overfill prevention device on tanks this size: a backup shut-off built into the valve. You can spot one by its three-sided handwheel. After that rule, the complaint says, swap companies made it their custom to fill tanks with seventeen, or seventeen and a half pounds. So safety explains twenty. It doesn't explain fifteen.
+
+#### 17 To 15
+For that, go back to 2008. That year, the complaint says, the cost of propane, steel and diesel was climbing. In April, it says, Blue Rhino's managers approved a plan. Put fifteen pounds in the tank instead of seventeen, and leave the price alone. Same tank. Same price. Two pounds less gas. The complaint calls that, in effect, a thirteen percent increase in the price of the propane. But one customer pushed back. Walmart, which the complaint calls the largest retailer of swap tanks in the country. On April twenty-eighth, it says, Walmart rejected the change, as a price increase it would not agree to. The next day, a senior Blue Rhino manager told the production team to stand down. Here's why Walmart could say no. Blue Rhino supplied about sixty percent of its stores. Its rival, AmeriGas, supplied about thirty-five. So if only one of them shrank its tank, Walmart had somewhere else to go. And AmeriGas had looked at a smaller fill that January, and dropped it. It feared a disadvantage if rivals didn't follow. Now, here is what the FTC alleged. On June eighteenth, Blue Rhino's president phoned AmeriGas's director of national accounts. The two called each other six more times over the next thirty hours. Two days after that first call, the complaint says, AmeriGas had a draft budget with fifteen-pound tanks in it. That summer, both companies moved to fifteen pounds. Walmart still held out. Then, on October sixth, the complaint says, Lowe's sent Blue Rhino an ultimatum. Move every customer to fifteen pounds within thirty days, or Lowe's goes back to seventeen, at the same price. That same day, it describes a sixteen-minute call between a Blue Rhino sales vice president and his counterpart at AmeriGas. Afterwards, Blue Rhino emailed Walmart, demanding it accept. Early the next morning, AmeriGas emailed Walmart too, in similar language. On October tenth, Walmart agreed. In the complaint's words: believing it had no alternative.
+
+#### The Case
+It took more than five years for the government to act. In March 2014, the FTC filed a complaint against both companies. It said Blue Rhino held about half of the wholesale market for swap tanks. AmeriGas, about thirty percent. No one else, more than nine. Notice what the complaint did not challenge: each company's own decision to put less in the tank. The allegation was that two rivals secretly agreed that neither would give way to Walmart. In October 2014, both companies settled. The orders became final in January 2015. Blue Rhino's order says the agreement is for settlement purposes only, and is not an admission that the law was broken. One commissioner voted no. The orders bar each company from agreeing with competitors to change fill levels, or to fix prices. Blue Rhino's runs until 2035. Direct buyers sued as well. In 2020, a court approved a class settlement with both companies: twelve point six million dollars. And the fill level? No one ordered it back up. Blue Rhino's order simply records it: fifteen pounds.
+
+#### Swap Or Refill
+So what should you do with an empty tank today? Blue Rhino's website says its grill tanks hold a net weight of fifteen pounds. AmeriGas's listing at Walmart says about fifteen too. It's on the label. Nothing is hidden. In 2021, the US weights and measures office wrote that most twenty-pound cylinders are filled and labeled to fifteen. A refill station can fill that same tank to the full twenty. That's a third more gas. On price, Ferrellgas, which owns Blue Rhino, said in 2024 that a swap costs somewhere between twenty and twenty-five dollars. And it said refilling can save up to a dollar seventy-five a gallon. U-Haul, which sells refills, puts a refill at about three to four dollars a gallon, against five to six for a swap. There's one more cost. When you swap, any gas left in your old tank goes back with it. But the swap wins on other things. Tens of thousands of places. Many open late. No hunting for a refill station. And if your tank is past its date, Ferrellgas says exchange companies recertify it. Refill outlets, in most cases, don't. So here's a fair rule. Good tank, and a refill station nearby: refill it. Old tank, or nine o'clock on a Saturday night: swap it. Either way, check the date on the collar, and know how many pounds you're paying for.
+
+#### The Idea
+The refill sells you propane. The swap sells you time, and a tank somebody checked. Twenty pounds is a safety rule. Fifteen is a business decision. If that was news to you, send this to whoever runs the grill. Next on Knoveo: why Snap-on tools cost so much, and the truck that sells them. Subscribe to Knoveo for the businesses hiding in plain sight.
+
+### Sources
+1. Blue Rhino, 'How much propane does Blue Rhino put in its tanks?' (read December 2026)
+2. FTC press release (31 October 2014)
+3. FTC complaint, AmeriGas and Blue Rhino matter (March 2014); these are allegations
+4. LP Gas magazine, Hall of Fame profile of Billy Prim (April 2023)
+5. Ferrellgas and Blue Rhino merger announcement (February 2004)
+6. Ferrellgas, fiscal 2026 fourth-quarter earnings call (25 September 2026)
+7. Propane 101, 'Cylinder exchange vs filling'
+8. US Department of Transportation (PHMSA), 'Is your cylinder safe to fill?'
+9. Home Depot listing, AmeriGas propane tank exchange (read December 2026)
+10. NIST Office of Weights and Measures, 'Measurement Matters' (July 2021)
+11. US Department of Transportation (PHMSA), overfilling prevention device FAQs
+12. Propane 101, 'OPD cylinder valves'
+13. FTC, statement of Chairwoman Ramirez and Commissioner Brill (31 October 2014)
+14. FTC press releases (31 October 2014 and 9 January 2015)
+15. FTC decision and order, Blue Rhino (January 2015); FTC press release (9 January 2015)
+16. Cohen Milstein, In re Pre-Filled Propane Tank Antitrust Litigation (final approval, June 2020)
+17. FTC decision and order, Blue Rhino (January 2015)
+18. Blue Rhino FAQ; Walmart listing, AmeriGas tank exchange (both read December 2026)
+19. U-Haul (2026): 'up to 33% more propane'. U-Haul sells refills
+20. Ferrellgas, 'Propane tank exchange vs refill' (June 2024)
+21. U-Haul, 'Propane refill vs exchange' (2026). U-Haul sells refills
